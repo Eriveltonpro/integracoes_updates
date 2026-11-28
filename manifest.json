@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28 15:04:52",
+ "gerado_em": "2026-11-28 15:10:36",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -31,15 +31,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.1.pack",
-    "conteudo": "0c614b15df2ea34c28df186397879ab5965a44c947f338394be96228198c74c0",
-    "notas": "popup fixo, combobox de motor e modelo, indicador de conexao, destaque da 1a vez",
+    "arquivo": "assistente_chat/1.0.2.pack",
+    "conteudo": "a406be64cbc1934c92b1329f8c5fd8ad4ebb9196096b78524eb87dab62f2de67",
+    "notas": "vigia: IA muda nunca prende o app; Parar na hora; cache da deteccao",
     "publicada_em": "2026-11-28",
     "requer": [],
     "revogadas": [],
-    "sha256": "853b95d6d055955bcd3434232ec48a7ce7197fa0a799562e3ff32b457f8275ea",
-    "tamanho": 114039,
-    "versao": "1.0.1"
+    "sha256": "c28063bdb7cf5c9822f3699fd4181bfe9b5bcf8d5d09e36975892f5371951ab9",
+    "tamanho": 114567,
+    "versao": "1.0.2"
    }
   },
   "auth_login": {
@@ -793,5 +793,5 @@
    }
   }
  },
- "serie": 478
+ "serie": 479
 }
