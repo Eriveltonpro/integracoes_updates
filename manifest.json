@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28 14:47:13",
+ "gerado_em": "2026-11-28 15:04:52",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -31,15 +31,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.0.pack",
-    "conteudo": "f890e067d52122b49870aa6df2cf658e23c0b2ab62287ce72daa95c61f26d456",
-    "notas": "primeira versao: chat que opera o app (Claude Code, Codex ou IA da conta) com confirmacao",
+    "arquivo": "assistente_chat/1.0.1.pack",
+    "conteudo": "0c614b15df2ea34c28df186397879ab5965a44c947f338394be96228198c74c0",
+    "notas": "popup fixo, combobox de motor e modelo, indicador de conexao, destaque da 1a vez",
     "publicada_em": "2026-11-28",
     "requer": [],
     "revogadas": [],
-    "sha256": "1c17c906ad2a960ad1fd0341be92df1d73ce956830232015d672a07eba404d28",
-    "tamanho": 109517,
-    "versao": "1.0.0"
+    "sha256": "853b95d6d055955bcd3434232ec48a7ce7197fa0a799562e3ff32b457f8275ea",
+    "tamanho": 114039,
+    "versao": "1.0.1"
    }
   },
   "auth_login": {
@@ -793,5 +793,5 @@
    }
   }
  },
- "serie": 477
+ "serie": 478
 }
