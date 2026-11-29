@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28 21:01:28",
+ "gerado_em": "2026-11-28 21:54:56",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -31,15 +31,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.2.pack",
-    "conteudo": "a406be64cbc1934c92b1329f8c5fd8ad4ebb9196096b78524eb87dab62f2de67",
-    "notas": "vigia: IA muda nunca prende o app; Parar na hora; cache da deteccao",
+    "arquivo": "assistente_chat/1.0.3.pack",
+    "conteudo": "7acb0fe5e3ce7732f5f2ace23d33c1527dd891f0f1af1a6d1e6406e6d08fe602",
+    "notas": "Claude Code do chat enxuto: sem ferramentas do computador e sem ganchos/CLAUDE.md do dono; resposta de 35-50 s para 5-10 s",
     "publicada_em": "2026-11-28",
     "requer": [],
     "revogadas": [],
-    "sha256": "c28063bdb7cf5c9822f3699fd4181bfe9b5bcf8d5d09e36975892f5371951ab9",
-    "tamanho": 114567,
-    "versao": "1.0.2"
+    "sha256": "84f16112f0163da905a1243d0e39863d1f6ad7a5ee3c02b708eda3e99c00b667",
+    "tamanho": 115323,
+    "versao": "1.0.3"
    }
   },
   "auth_login": {
@@ -808,5 +808,5 @@
    }
   }
  },
- "serie": 480
+ "serie": 481
 }
