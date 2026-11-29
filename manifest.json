@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28 21:54:56",
+ "gerado_em": "2026-11-28 22:05:01",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -31,15 +31,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.3.pack",
-    "conteudo": "7acb0fe5e3ce7732f5f2ace23d33c1527dd891f0f1af1a6d1e6406e6d08fe602",
-    "notas": "Claude Code do chat enxuto: sem ferramentas do computador e sem ganchos/CLAUDE.md do dono; resposta de 35-50 s para 5-10 s",
+    "arquivo": "assistente_chat/1.0.4.pack",
+    "conteudo": "aacb18274360778c2386d41b75d4f48cebb2986cfc35af644101eef5ee3cdb5b",
+    "notas": "Painel avisa quando o programa para de responder e solta o Parar (nao fica girando para sempre)",
     "publicada_em": "2026-11-28",
     "requer": [],
     "revogadas": [],
-    "sha256": "84f16112f0163da905a1243d0e39863d1f6ad7a5ee3c02b708eda3e99c00b667",
-    "tamanho": 115323,
-    "versao": "1.0.3"
+    "sha256": "6f391cae2b5daa51b804ee2ca42a3f36df873d1c312bb0627180c8b960bfe0a9",
+    "tamanho": 115689,
+    "versao": "1.0.4"
    }
   },
   "auth_login": {
@@ -808,5 +808,5 @@
    }
   }
  },
- "serie": 481
+ "serie": 482
 }
