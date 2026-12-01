@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01 19:37:59",
+ "gerado_em": "2026-12-01 20:34:21",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -735,8 +735,8 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.67.pack",
-    "conteudo": "dd03d98ee5ad6f4d18f2354cda23fcffa3973d2c4bad5972fece35dd9e9a9660",
+    "arquivo": "tts_likepoints/1.4.68.pack",
+    "conteudo": "3d34572561a8e6dc97f3c82bfa9cc7668be6ca987b8e6e37fb0f0c8e8d2511a1",
     "notas": "",
     "publicada_em": "2026-12-01",
     "requer": [
@@ -745,9 +745,9 @@
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "1f8276c6b4847b2a228be9ee0deb6fb637798a3d13913e468b3f3859e36707bc",
-    "tamanho": 120158,
-    "versao": "1.4.67"
+    "sha256": "edfc1acdc2a0c0b993f21a47908e2b0b19971e7e4b386fcd4b4e9301e29d7a32",
+    "tamanho": 120239,
+    "versao": "1.4.68"
    }
   },
   "verificar_canal": {
@@ -825,5 +825,5 @@
    }
   }
  },
- "serie": 501
+ "serie": 502
 }
