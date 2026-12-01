@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01 15:45:10",
+ "gerado_em": "2026-12-01 16:37:21",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -27,6 +27,23 @@
     "sha256": "37178b11805b73e986f5f0171cb0ad89f44538f86d2c2e21c734eb41e1fe76a6",
     "tamanho": 10325,
     "versao": "1.2.0"
+   }
+  },
+  "aprimorar_video": {
+   "1": {
+    "arquivo": "aprimorar_video/1.0.0.pack",
+    "conteudo": "d30da51316d8dd909dfcf7f9bd8276a5a567f419230ccfe977547e6bf33f0ea5",
+    "notas": "1.0.0: FastDVDnet (MIT) embutido em ONNX fp16 para o granulado; retoque de pele proprio (filtro guiado + uniformizar tom e olheiras) com mascara do MediaPipe Selfie Multiclass e Face Landmarker (Apache-2.0, 21 MB baixados na primeira vez); imagem (claros, contraste, vibracao, calor, nitidez); contato visual (move so a iris). onnxruntime-directml; sem placa cai no modo leve do processador.",
+    "publicada_em": "2026-12-01",
+    "requer": [
+     "onnxruntime",
+     "numpy",
+     "PIL"
+    ],
+    "revogadas": [],
+    "sha256": "0dd5f1ff787a3070d8d35a41cda293d8f1c58e2cd3705330b8edccd1edf746bc",
+    "tamanho": 6384388,
+    "versao": "1.0.0"
    }
   },
   "assistente_chat": {
@@ -808,5 +825,5 @@
    }
   }
  },
- "serie": 497
+ "serie": 498
 }
