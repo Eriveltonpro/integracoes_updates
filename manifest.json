@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02 12:51:16",
+ "gerado_em": "2026-12-02 13:06:49",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -735,9 +735,9 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.70.pack",
-    "conteudo": "c88342571dd21811831a6b19291cc4863431df73c85284408262a60773752b03",
-    "notas": "pronuncia aprendida do audio do dono: IA i-a, ChatGPT chat, Like Points points, ElevenLabs, NVIDIA, Studio, dark, faceless",
+    "arquivo": "tts_likepoints/1.4.71.pack",
+    "conteudo": "e37dc85f7d41e046dc395a79a48dd4d156b4e43f652924873f28e968fb23719c",
+    "notas": "narrar_conferido: fala de motor externo (ai33/MiniMax) conferida no whisper, refaz 3x e parte a frase; Gemini jemini, faceless feissiles",
     "publicada_em": "2026-12-02",
     "requer": [
      "edge_tts",
@@ -745,9 +745,9 @@
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "2086f01ab3bcbb2c82251b7973b1d492d6c68e30d8dbc16edc43769bcc9f9b24",
-    "tamanho": 122117,
-    "versao": "1.4.70"
+    "sha256": "4a1f58512da82c53fa2f216fa7ecbc7c37760d93003d18249a4de525afcb1ddd",
+    "tamanho": 122387,
+    "versao": "1.4.71"
    }
   },
   "verificar_canal": {
@@ -825,5 +825,5 @@
    }
   }
  },
- "serie": 504
+ "serie": 505
 }
