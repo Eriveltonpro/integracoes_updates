@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02 10:27:39",
+ "gerado_em": "2026-12-02 12:51:16",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -735,9 +735,9 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.69.pack",
-    "conteudo": "6384db1786dfdfa9c7a00656cc3e257e21edf033caf872158515a80973db5b26",
-    "notas": "1.4.69 (02/12/2026): caixa alta de roteiro nao e' sigla - THE/THIS/WAR em ingles (e COM/UMA/PARA em pt) saiam soletrados ou errados (T-H-E); agora viram minuscula, e so' sigla de verdade (FBI, USA, AI, NASA...) fica em caixa alta; idioma que nao e' pt nao usa mais a IA de fonetica nem o dicionario aprendido (tinha fonetica em portugues em texto ingles: the>dha, and>end).",
+    "arquivo": "tts_likepoints/1.4.70.pack",
+    "conteudo": "c88342571dd21811831a6b19291cc4863431df73c85284408262a60773752b03",
+    "notas": "pronuncia aprendida do audio do dono: IA i-a, ChatGPT chat, Like Points points, ElevenLabs, NVIDIA, Studio, dark, faceless",
     "publicada_em": "2026-12-02",
     "requer": [
      "edge_tts",
@@ -745,9 +745,9 @@
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "7c1098664971fb782df4375aa4cd5ab0ec244346a6827653f201df5af4fa8980",
-    "tamanho": 121883,
-    "versao": "1.4.69"
+    "sha256": "2086f01ab3bcbb2c82251b7973b1d492d6c68e30d8dbc16edc43769bcc9f9b24",
+    "tamanho": 122117,
+    "versao": "1.4.70"
    }
   },
   "verificar_canal": {
@@ -825,5 +825,5 @@
    }
   }
  },
- "serie": 503
+ "serie": 504
 }
