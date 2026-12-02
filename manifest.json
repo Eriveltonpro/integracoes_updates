@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02 13:06:49",
+ "gerado_em": "2026-12-02 13:08:03",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -735,9 +735,9 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.71.pack",
-    "conteudo": "e37dc85f7d41e046dc395a79a48dd4d156b4e43f652924873f28e968fb23719c",
-    "notas": "narrar_conferido: fala de motor externo (ai33/MiniMax) conferida no whisper, refaz 3x e parte a frase; Gemini jemini, faceless feissiles",
+    "arquivo": "tts_likepoints/1.4.72.pack",
+    "conteudo": "2b4bdfe65652960a472812405287df146db435452f7365dbf2c6791bfdbd0223",
+    "notas": "junta 1.4.71 (pronuncia do dono + narrar_conferido) com o 1.4.70 do Mac (Chatterbox em Apple Silicon)",
     "publicada_em": "2026-12-02",
     "requer": [
      "edge_tts",
@@ -745,9 +745,9 @@
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "4a1f58512da82c53fa2f216fa7ecbc7c37760d93003d18249a4de525afcb1ddd",
-    "tamanho": 122387,
-    "versao": "1.4.71"
+    "sha256": "9ba5e4150bc646af3de505178a7e6376b6ab6d2da0b484d54c122b2aaf07d051",
+    "tamanho": 123423,
+    "versao": "1.4.72"
    }
   },
   "verificar_canal": {
@@ -825,5 +825,5 @@
    }
   }
  },
- "serie": 505
+ "serie": 506
 }
