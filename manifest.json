@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02 14:32:13",
+ "gerado_em": "2026-12-02 16:07:49",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -305,18 +305,18 @@
   },
   "gemini_imagens": {
    "1": {
-    "arquivo": "gemini_imagens/1.0.13.pack",
-    "conteudo": "2a3082b96436bcd68d0af1b500127571574e571b295f321d4166bb4752881bbb",
+    "arquivo": "gemini_imagens/1.0.14.pack",
+    "conteudo": "56664f9e2beb649c869b0b727a9b8f70bc535cec47979496b4410dabdce5d429",
     "notas": "",
-    "publicada_em": "2026-11-26",
+    "publicada_em": "2026-12-02",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "ad47f7def11c649549ba2025093ccc887c104d79d5eae27abdbe9e0b1007f37e",
-    "tamanho": 47865,
-    "versao": "1.0.13"
+    "sha256": "94c463902cf576b70516ccbbb8090861e7f1f722e0150f3aa424796622160c2d",
+    "tamanho": 51808,
+    "versao": "1.0.14"
    }
   },
   "grok": {
@@ -825,5 +825,5 @@
    }
   }
  },
- "serie": 509
+ "serie": 510
 }
