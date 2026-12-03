@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03 15:55:15",
+ "gerado_em": "2026-12-03 19:15:18",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -103,15 +103,15 @@
   },
   "b_roll": {
    "1": {
-    "arquivo": "b_roll/1.0.1.pack",
-    "conteudo": "7baf271ef9aadf22ca90739e93b05efb501fac34c23d8f461efac186e9108bbe",
-    "notas": "Filmes Comentados: download com componente JS + yt-dlp de reserva, painel que cabe, filtros de cena",
-    "publicada_em": "2026-11-17",
+    "arquivo": "b_roll/1.1.0.pack",
+    "conteudo": "9a2176d8a6904b1944489de5551aa1ff3f585722a9e1bd2ee0382ad62f5ee338",
+    "notas": "",
+    "publicada_em": "2026-12-03",
     "requer": [],
     "revogadas": [],
-    "sha256": "1dc0f5e65a4395eb36c21bb7a42134502864c23350f5add218089dfcab8a5218",
-    "tamanho": 22793,
-    "versao": "1.0.1"
+    "sha256": "c8bc94a917b4646e18591b4e79f8c3c3b5b7fa43e1ddec850ba3c326231cbf8a",
+    "tamanho": 25819,
+    "versao": "1.1.0"
    }
   },
   "bilibili_uploader": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 511
+ "serie": 512
 }
