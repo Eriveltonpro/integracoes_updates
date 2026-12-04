@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04 10:25:07",
+ "gerado_em": "2026-12-04 14:26:34",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -174,18 +174,18 @@
   },
   "chatgpt_imagens": {
    "1": {
-    "arquivo": "chatgpt_imagens/1.6.15.pack",
-    "conteudo": "ef4ccf1d94e4ba4967f131258c7a0623a3e4cbc21574f6ea8b72a5644e9eeee3",
-    "notas": "",
-    "publicada_em": "2026-11-23",
+    "arquivo": "chatgpt_imagens/1.6.16.pack",
+    "conteudo": "8c4f3de4d73815a2cac76dc49992f1aac1bb34a368fcb491a6fd7dee58b9e2b4",
+    "notas": "limite do ChatGPT reconhecido; sem insistir em loop",
+    "publicada_em": "2026-12-04",
     "requer": [
      "selenium",
      "PIL"
     ],
     "revogadas": [],
-    "sha256": "51c96b8209d6e10a8753a0511e707970d238e9f2d9b2fb1de562b62403ca7786",
-    "tamanho": 46547,
-    "versao": "1.6.15"
+    "sha256": "75631cc8d887f0923b0d9ea2855f96da57dbc6193c47e49b545e847111f3f379",
+    "tamanho": 49182,
+    "versao": "1.6.16"
    }
   },
   "comfyui_imagens": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 521
+ "serie": 522
 }
