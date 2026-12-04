@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03 20:08:57",
+ "gerado_em": "2026-12-03 21:08:52",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -77,15 +77,15 @@
   },
   "avatar_falante": {
    "1": {
-    "arquivo": "avatar_falante/1.1.3.pack",
-    "conteudo": "843c37f47be44eccd5fbe30075621fe02c05a4604803b8f42ead1a3121a894f5",
-    "notas": "",
-    "publicada_em": "2026-12-02",
+    "arquivo": "avatar_falante/1.1.4.pack",
+    "conteudo": "6ae97017d17845f0f1368daa082d798c6824cf250073bdde0c8b05db0a2d079e",
+    "notas": "boca nitida por padrao (nitidez=True): realce + grao so na regiao refeita pelo MuseTalk; video final juntado em h264_nvenc na placa do gpukit",
+    "publicada_em": "2026-12-03",
     "requer": [],
     "revogadas": [],
-    "sha256": "3a9f560e1cbf82b25cf398d0b0ecfa30e0c27f8706b3a0203d8ab85d0b1681f5",
-    "tamanho": 34140,
-    "versao": "1.1.3"
+    "sha256": "ce5062a0b2a1f701e0eec05407bf5ad2797f38f57be22a321346b6f376a36ccb",
+    "tamanho": 35035,
+    "versao": "1.1.4"
    }
   },
   "avatar_narrador": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 517
+ "serie": 518
 }
