@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04 08:59:53",
+ "gerado_em": "2026-12-04 09:26:29",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -751,19 +751,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.72.pack",
-    "conteudo": "2b4bdfe65652960a472812405287df146db435452f7365dbf2c6791bfdbd0223",
-    "notas": "junta 1.4.71 (pronuncia do dono + narrar_conferido) com o 1.4.70 do Mac (Chatterbox em Apple Silicon)",
-    "publicada_em": "2026-12-02",
+    "arquivo": "tts_likepoints/1.4.73.pack",
+    "conteudo": "f468cafaece620a0243d10af04ec8008e9f0f1fa14afa10b1204ca243d8a575b",
+    "notas": "",
+    "publicada_em": "2026-12-04",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "9ba5e4150bc646af3de505178a7e6376b6ab6d2da0b484d54c122b2aaf07d051",
-    "tamanho": 123423,
-    "versao": "1.4.72"
+    "sha256": "3f8f1065ca0fb87378764df4c5259646c5066ce0db345f25faa95a2c0a98b64d",
+    "tamanho": 123440,
+    "versao": "1.4.73"
    }
   },
   "verificar_canal": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 519
+ "serie": 520
 }
