@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03 21:08:52",
+ "gerado_em": "2026-12-04 08:59:53",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -461,18 +461,18 @@
   },
   "muse": {
    "1": {
-    "arquivo": "muse/1.0.0.pack",
-    "conteudo": "f20b2810f0cbe69c85cd6fcedce8e5451eb9adac29bef48c10b431f71b307c36",
-    "notas": "Muse 1.0.0: imagem e video no muse.ai, contrato de fallback (gerar_imagens/gerar_videos/disponivel)",
-    "publicada_em": "2026-12-03",
+    "arquivo": "muse/1.0.1.pack",
+    "conteudo": "afabc1d61d28b9a06b67003d1dbe8033c04670a3380503de17745a023ad8b9c5",
+    "notas": "",
+    "publicada_em": "2026-12-04",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "2d3db002e7d4e105fc2e56f3dae9282c930260b656521c06a853988d6102a55f",
-    "tamanho": 44884,
-    "versao": "1.0.0"
+    "sha256": "20df52da2eb1123920ebebc635df99df2317e709eef3e4d94701637103f3cc9b",
+    "tamanho": 44877,
+    "versao": "1.0.1"
    }
   },
   "musica_livre": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 518
+ "serie": 519
 }
