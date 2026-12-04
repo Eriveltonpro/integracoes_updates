@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04 16:30:00",
+ "gerado_em": "2026-12-04 17:32:01",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -797,18 +797,18 @@
   },
   "vids": {
    "1": {
-    "arquivo": "vids/1.0.23.pack",
-    "conteudo": "c4732bb6961ed9f69eef37d8609ba53ccbc273059871723d03e5f7b935f832fd",
-    "notas": "Chrome da janela fecha com calma (taskkill sem /F e espera) antes de forcar: o Google nao derruba a conta ao reabrir",
-    "publicada_em": "2026-11-06",
+    "arquivo": "vids/1.0.24.pack",
+    "conteudo": "bb8cd68f669b7e7d6b9d0803f766e5c7c7db5d933a4301c14c1e422582f0e609",
+    "notas": "12/2026: modal 'Vamos comecar a criar' (chega atrasado) fechado com proporcao certa, prazo e erro claro; clique que encontra o modal por cima fecha e segue; Animar sobe a imagem pelo botao 'Adicionar imagem' (input novo fora do painel), seletor de arquivo do Windows interceptado",
+    "publicada_em": "2026-12-04",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "d7dac68b26dd50d1b476933d8d79e54740b66f149ecc5a00434c70de3058fb41",
-    "tamanho": 60090,
-    "versao": "1.0.23"
+    "sha256": "deedcb704379de9ab78bfd2ab96a546e7af2b3d16f7e7fef96d658026e7983e9",
+    "tamanho": 63294,
+    "versao": "1.0.24"
    }
   },
   "youtube_seo": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 523
+ "serie": 524
 }
