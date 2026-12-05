@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05 14:49:23",
+ "gerado_em": "2026-12-05 14:55:37",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -429,18 +429,18 @@
   },
   "motion_graficos": {
    "1": {
-    "arquivo": "motion_graficos/1.0.22.pack",
-    "conteudo": "763e0e254e60a039a4bb5b5e346c1bf376fd54cbd9dee68bb8be5dd71c3a5eb1",
-    "notas": "",
-    "publicada_em": "2026-11-26",
+    "arquivo": "motion_graficos/1.0.23.pack",
+    "conteudo": "063cf0fbb0287f3143555e55c751be247260ce49d2e12650281385b017497a88",
+    "notas": "Ilustracao por codigo (papel/colagem), mola real, transicoes plano-sequencia",
+    "publicada_em": "2026-12-05",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "1f323ac682a634b124d35f713aaa928fdd025d1dbdde9b2ab521cb8fb2b5ceea",
-    "tamanho": 155825,
-    "versao": "1.0.22"
+    "sha256": "4717fbbd58b2c37e731346af43eb767705d7c311509022ab02d9accbfd372213",
+    "tamanho": 166169,
+    "versao": "1.0.23"
    }
   },
   "motion_html": {
@@ -841,5 +841,5 @@
    }
   }
  },
- "serie": 527
+ "serie": 528
 }
