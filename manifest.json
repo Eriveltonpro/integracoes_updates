@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07 19:03:08",
+ "gerado_em": "2026-12-07 20:08:58",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -768,9 +768,9 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.75.pack",
-    "conteudo": "3742f924facd4a38104a81ede10cfc6bf5b2417d8ba5ade960ae33f9af758f26",
-    "notas": "Voz multilingue: frase curta (ate 6 palavras) leva ancora em portugues; antes saia em italiano/ingles/espanhol (cliente E Se Viral 07/12)",
+    "arquivo": "tts_likepoints/1.4.77.pack",
+    "conteudo": "e8f1c9b739ea3088ef223f926818c55ebb9f2dbcab61fd8987a550924f3d61a7",
+    "notas": "",
     "publicada_em": "2026-12-07",
     "requer": [
      "edge_tts",
@@ -778,9 +778,9 @@
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "2aa3a6ec6afce42bf196fd54dd897d3b84d5bd6e56c1eb1ccfe1ac2953baf693",
-    "tamanho": 123510,
-    "versao": "1.4.75"
+    "sha256": "34d3ac07a9c0269a625959b8357a052732de847fd645415e9496b1d69c4118eb",
+    "tamanho": 123584,
+    "versao": "1.4.77"
    }
   },
   "verificar_canal": {
@@ -858,5 +858,5 @@
    }
   }
  },
- "serie": 533
+ "serie": 534
 }
