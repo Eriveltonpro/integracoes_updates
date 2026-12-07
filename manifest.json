@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07 14:11:08",
+ "gerado_em": "2026-12-07 18:50:11",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -267,6 +267,23 @@
     "revogadas": [],
     "sha256": "918062dead7cd2601273b42201a16d62a373a1f601879234a2b7b03449fd7096",
     "tamanho": 13995,
+    "versao": "1.0.0"
+   }
+  },
+  "fingerprint_projeto": {
+   "1": {
+    "arquivo": "fingerprint_projeto/1.0.0.pack",
+    "conteudo": "6c2363f2f3566e9a32d1a6a79c507247103c9a0e20ec50407116bbc4608a94bc",
+    "notas": "1.0.0 (07/12/2026): nasce do motor do MultiLogin. Cofre em %LOCALAPPDATA%\\LikePoints\\fingerprints compartilhado entre todas as ferramentas; um fingerprint por projeto (vincular/do_projeto). Maquina tirada de catalogo de PCs reais, mesmo fabricante de placa do PC e mesmo zoom do Windows; SO, UA e fontes sao os reais (coerencia). Muda por projeto: CPU, memoria, tela, WebGL, ruido deterministico de canvas (toDataURL/getImageData/toBlob) e audio, idioma. Proxy salvo no fingerprint, liga/desliga sem perder; com proxy ligado fuso, idioma e geolocalizacao seguem o IP (teste na abertura, senao o ultimo bom). Abre Chrome comum por Popen + CDP (sem flag de automacao); Selenium so anexa por debuggerAddress.",
+    "publicada_em": "2026-12-07",
+    "requer": [
+     "websocket",
+     "psutil",
+     "selenium"
+    ],
+    "revogadas": [],
+    "sha256": "84c30ce4f7a7b9cbaa2f558283a37444740e95dc4b41edcddcf4b8bde3da931f",
+    "tamanho": 39073,
     "versao": "1.0.0"
    }
   },
@@ -841,5 +858,5 @@
    }
   }
  },
- "serie": 531
+ "serie": 532
 }
