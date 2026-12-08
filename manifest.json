@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08 16:39:44",
+ "gerado_em": "2026-12-08 16:53:37",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -116,17 +116,17 @@
   },
   "bilibili_uploader": {
    "1": {
-    "arquivo": "bilibili_uploader/1.0.4.pack",
-    "conteudo": "afce8b5300eb2e38e73369ea2fceba89ddae47300fc7c30209a07f25c4bce33d",
+    "arquivo": "bilibili_uploader/1.0.6.pack",
+    "conteudo": "bbedc93feea42ac2e6a1b814c57605d5b09a684216f7a9c3f9047338e97388c8",
     "notas": "",
-    "publicada_em": "2026-10-16",
+    "publicada_em": "2026-12-08",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "7704470f6ce83b20a084fa7ac90bb324484d533f1b639729e4a66d839c170de0",
-    "tamanho": 30835,
-    "versao": "1.0.4"
+    "sha256": "3c03e3f5602f88f49263d489766e1fcdad0c2489cbb978b18d3da6143337cf51",
+    "tamanho": 32272,
+    "versao": "1.0.6"
    }
   },
   "bonecos_palito": {
@@ -244,17 +244,17 @@
   },
   "facebook_uploader": {
    "1": {
-    "arquivo": "facebook_uploader/1.1.4.pack",
-    "conteudo": "f8e8f3527c1c821a5adc23954d3fe1fc304dcd24dc76e3ac2b185b3b5fd17014",
+    "arquivo": "facebook_uploader/1.1.8.pack",
+    "conteudo": "67c88535c40f2157bf2c42e4466ad7d7e904e02da43d36bd6ab75887d45dbc01",
     "notas": "",
-    "publicada_em": "2026-11-17",
+    "publicada_em": "2026-12-08",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "90dc4740a0575ec5c62e3ea393a29b5a92a28d74729161e11c92573338ceff77",
-    "tamanho": 32427,
-    "versao": "1.1.4"
+    "sha256": "c66d31f84d4bb7a76bf09d27aa90e930195af6e90e5959097df3c9564c7f877c",
+    "tamanho": 34514,
+    "versao": "1.1.8"
    }
   },
   "fatos_reais": {
@@ -272,8 +272,8 @@
   },
   "fingerprint_projeto": {
    "1": {
-    "arquivo": "fingerprint_projeto/1.2.0.pack",
-    "conteudo": "d8bd1a17cb81efab62000a4ab4b74423fba10a10c7d9677d4270ed2379001ba6",
+    "arquivo": "fingerprint_projeto/1.2.1.pack",
+    "conteudo": "04ee4a62df17aeb6e2c2e2e479a9ae1a061dc3736c94b54aefb1b5e3932d2cf7",
     "notas": "",
     "publicada_em": "2026-12-08",
     "requer": [
@@ -282,9 +282,9 @@
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "39e8db1ca756e6f27f1907768a965ef9a6d34fcde8a1809c369422b6762be341",
-    "tamanho": 42737,
-    "versao": "1.2.0"
+    "sha256": "e1db015e059d1f1af7cb44d0492e7575e92329409716511cb27281ea8aab4387",
+    "tamanho": 42963,
+    "versao": "1.2.1"
    }
   },
   "flow": {
@@ -385,17 +385,17 @@
   },
   "instagram_uploader": {
    "1": {
-    "arquivo": "instagram_uploader/1.0.9.pack",
-    "conteudo": "be5c5aa4860026f79797470a21945d3687c5397facc0b9b994bbb1513472f48a",
-    "notas": "1.0.9 (26/11/2026): Reel saia quadrado (1:1) cortando o alto e o pe do video. Na tela Cortar o motor agora abre 'Selecionar corte' e escolhe 'Original' (video vertical vai 9:16 inteiro); vale tambem pro carrossel.",
-    "publicada_em": "2026-11-26",
+    "arquivo": "instagram_uploader/1.0.10.pack",
+    "conteudo": "28dc060f81ab413a7262fe9839c3ae9580365c75a773b795a5cd20ebbce40098",
+    "notas": "",
+    "publicada_em": "2026-12-08",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "331f2a63e64ddc8e1c8f0fd55a3791f2d06b19f69729a88dc011d80e5830cb90",
-    "tamanho": 25788,
-    "versao": "1.0.9"
+    "sha256": "2bd9fd6d2618ad8115d1c76be2d942033497760ad9f37e87a77e8cdc24a3551b",
+    "tamanho": 26444,
+    "versao": "1.0.10"
    }
   },
   "interface_janela": {
@@ -843,20 +843,20 @@
   },
   "youtube_uploader": {
    "1": {
-    "arquivo": "youtube_uploader/1.0.34.pack",
-    "conteudo": "377d32daa15ec0c59c887f42e5ee985e9f1e090890e5cf2ee42de46b263c2e15",
-    "notas": "conta parada ha' dias nao aparece mais como 'sem login': signin_prompt do YouTube com cookie valido confere de novo",
+    "arquivo": "youtube_uploader/1.0.35.pack",
+    "conteudo": "691c87ea40c3f10573279cdfdbf943f0486c05186b1dac555bc9f5e0e1efd2bd",
+    "notas": "",
     "publicada_em": "2026-12-08",
     "requer": [
      "selenium",
      "requests"
     ],
     "revogadas": [],
-    "sha256": "c5e1b66a32c02b05f724703a8e9d1c37ba166cdaddfa6ef093978cb288511f97",
-    "tamanho": 133138,
-    "versao": "1.0.34"
+    "sha256": "db6b38ef881547faa17d101b5904db4352f5f8fe9a8b42b13f6ae74e57575f34",
+    "tamanho": 133669,
+    "versao": "1.0.35"
    }
   }
  },
- "serie": 539
+ "serie": 544
 }
