@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08 16:36:25",
+ "gerado_em": "2026-12-08 16:39:44",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -843,20 +843,20 @@
   },
   "youtube_uploader": {
    "1": {
-    "arquivo": "youtube_uploader/1.0.33.pack",
-    "conteudo": "29979e5a5964cf4e7abae41ec204d9f5a4a6f33d3eab3f89f19e6df142b4ac6a",
-    "notas": "Limite diario com o assistente aberto: para na 2a tentativa de Programar/Salvar em vez de insistir 15 min.",
-    "publicada_em": "2026-11-24",
+    "arquivo": "youtube_uploader/1.0.34.pack",
+    "conteudo": "377d32daa15ec0c59c887f42e5ee985e9f1e090890e5cf2ee42de46b263c2e15",
+    "notas": "conta parada ha' dias nao aparece mais como 'sem login': signin_prompt do YouTube com cookie valido confere de novo",
+    "publicada_em": "2026-12-08",
     "requer": [
      "selenium",
      "requests"
     ],
     "revogadas": [],
-    "sha256": "d3539c59c823941a03014cda4cf4ce969435618351745b276a841257d248d629",
-    "tamanho": 132868,
-    "versao": "1.0.33"
+    "sha256": "c5e1b66a32c02b05f724703a8e9d1c37ba166cdaddfa6ef093978cb288511f97",
+    "tamanho": 133138,
+    "versao": "1.0.34"
    }
   }
  },
- "serie": 538
+ "serie": 539
 }
