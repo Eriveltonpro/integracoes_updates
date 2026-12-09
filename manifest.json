@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09 16:48:31",
+ "gerado_em": "2026-12-09 17:36:07",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -18,15 +18,15 @@
   },
   "ai33": {
    "1": {
-    "arquivo": "ai33/1.2.0.pack",
-    "conteudo": "7c5992e35b0e4c932fc26d65f41f233ee3f440dd8fd2fb0fd6aa081373aa1d64",
-    "notas": "",
-    "publicada_em": "2026-11-23",
+    "arquivo": "ai33/1.2.1.pack",
+    "conteudo": "c6cfa9d72cfff53153ff0e3592928422c0e04e6b64fbd7b10780f34fff5498b9",
+    "notas": "narracao ai33 com pronuncia da casa; legenda com grafia original",
+    "publicada_em": "2026-12-09",
     "requer": [],
     "revogadas": [],
-    "sha256": "37178b11805b73e986f5f0171cb0ad89f44538f86d2c2e21c734eb41e1fe76a6",
-    "tamanho": 10325,
-    "versao": "1.2.0"
+    "sha256": "8aa41591214ff1dbb16f870f2215bbc04c622e1d464b5804f608fb6e7c875455",
+    "tamanho": 10789,
+    "versao": "1.2.1"
    }
   },
   "aprimorar_video": {
@@ -884,5 +884,5 @@
    }
   }
  },
- "serie": 555
+ "serie": 556
 }
