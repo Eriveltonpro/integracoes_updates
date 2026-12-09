@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09 14:25:25",
+ "gerado_em": "2026-12-09 14:25:48",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -634,15 +634,15 @@
   },
   "pronuncias": {
    "1": {
-    "arquivo": "pronuncias/1.0.0.pack",
-    "conteudo": "48fef9141a9d64150ea9b1c624e8582ac736717f7e112718ceaf6125ae822c22",
-    "notas": "dicionario de pronuncia grande (4 mil termos) em toda narracao",
+    "arquivo": "pronuncias/1.0.1.pack",
+    "conteudo": "682c73fcab7b978a391c6b33bb81a816c2a54c608b4ffb73335e7f60c43de1f5",
+    "notas": "termo terminado em numero nao corta versao (2.0)",
     "publicada_em": "2026-12-09",
     "requer": [],
     "revogadas": [],
-    "sha256": "9c764393ece121b60250d8d5f802caa7861ead0de6edda12037b4a70631e4d5a",
-    "tamanho": 69252,
-    "versao": "1.0.0"
+    "sha256": "9b814fc41ccc9930d3b153fd10746366d3ef4bc317e1c77d1532867b119e3d18",
+    "tamanho": 69263,
+    "versao": "1.0.1"
    }
   },
   "remover_fundo": {
@@ -884,5 +884,5 @@
    }
   }
  },
- "serie": 551
+ "serie": 552
 }
