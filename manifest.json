@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09 14:25:48",
+ "gerado_em": "2026-12-09 16:16:26",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -794,9 +794,9 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.81.pack",
-    "conteudo": "aefe0f55122cb51c96073fa67e4f4fcc1de0c33f38348fb7a731968cf84edf0f",
-    "notas": "pronuncia: versao de programa (2.0) lida certo + dicionario grande",
+    "arquivo": "tts_likepoints/1.4.82.pack",
+    "conteudo": "b4ead697c89d0d3caa35c7aff01d247b231d9fed2e1f0bef1f60c78116bba434",
+    "notas": "pronuncia: URL, 118k/1,5M e dia 1 falados certo",
     "publicada_em": "2026-12-09",
     "requer": [
      "edge_tts",
@@ -804,9 +804,9 @@
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "9970e480ac7d47816a123cd08a4e25bbba69dd798fdd9263af74c874b9e88a00",
-    "tamanho": 181224,
-    "versao": "1.4.81"
+    "sha256": "dbd3a59ff18957db2414638072d4380825731d3bc60c52b9fa3103b75ac3645b",
+    "tamanho": 182718,
+    "versao": "1.4.82"
    }
   },
   "verificar_canal": {
@@ -884,5 +884,5 @@
    }
   }
  },
- "serie": 552
+ "serie": 553
 }
