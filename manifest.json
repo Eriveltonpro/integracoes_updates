@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09 13:06:16",
+ "gerado_em": "2026-12-09 14:15:33",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -632,6 +632,19 @@
     "versao": "1.0.0"
    }
   },
+  "pronuncias": {
+   "1": {
+    "arquivo": "pronuncias/1.0.0.pack",
+    "conteudo": "48fef9141a9d64150ea9b1c624e8582ac736717f7e112718ceaf6125ae822c22",
+    "notas": "dicionario de pronuncia grande (4 mil termos) em toda narracao",
+    "publicada_em": "2026-12-09",
+    "requer": [],
+    "revogadas": [],
+    "sha256": "9c764393ece121b60250d8d5f802caa7861ead0de6edda12037b4a70631e4d5a",
+    "tamanho": 69252,
+    "versao": "1.0.0"
+   }
+  },
   "remover_fundo": {
    "1": {
     "arquivo": "remover_fundo/1.1.0.pack",
@@ -781,19 +794,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.79.pack",
-    "conteudo": "4991e588488d2761ffb65bd04e0bebc20a246099aee1e8af81c6e5cbfb9892cd",
+    "arquivo": "tts_likepoints/1.4.80.pack",
+    "conteudo": "ac4a4ce0c048f023426e6e0ef7061e7bf0b2b2e42bde6996899a8b6e60da007d",
     "notas": "",
-    "publicada_em": "2026-12-07",
+    "publicada_em": "2026-12-09",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "2c5064d4cc1decf499c6388222aa21c3cf4b0d1a0d908edc2a77714d7eba4091",
-    "tamanho": 123675,
-    "versao": "1.4.79"
+    "sha256": "3c90e6699384a32d353425fb57ad307ca19f1e0d6a22a794bf0602f95c18f5d5",
+    "tamanho": 181113,
+    "versao": "1.4.80"
    }
   },
   "verificar_canal": {
@@ -871,5 +884,5 @@
    }
   }
  },
- "serie": 548
+ "serie": 550
 }
