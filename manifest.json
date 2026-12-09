@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09 17:36:07",
+ "gerado_em": "2026-12-09 19:03:40",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -634,15 +634,15 @@
   },
   "pronuncias": {
    "1": {
-    "arquivo": "pronuncias/1.0.1.pack",
-    "conteudo": "682c73fcab7b978a391c6b33bb81a816c2a54c608b4ffb73335e7f60c43de1f5",
-    "notas": "termo terminado em numero nao corta versao (2.0)",
+    "arquivo": "pronuncias/1.0.2.pack",
+    "conteudo": "ce4e6637f88f25c278a2421b7ce1da614e7e4b2c5a92ea6ff68886e0d1c21576",
+    "notas": "siglas soletradas com hifen: sem pausa entre letras",
     "publicada_em": "2026-12-09",
     "requer": [],
     "revogadas": [],
-    "sha256": "9b814fc41ccc9930d3b153fd10746366d3ef4bc317e1c77d1532867b119e3d18",
-    "tamanho": 69263,
-    "versao": "1.0.1"
+    "sha256": "aceff5fcaadee294f2253c548d6ba7dfbb2ba243792cd1e0ebc7a68eef81ee09",
+    "tamanho": 69584,
+    "versao": "1.0.2"
    }
   },
   "remover_fundo": {
@@ -884,5 +884,5 @@
    }
   }
  },
- "serie": 556
+ "serie": 557
 }
