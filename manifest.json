@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08 19:25:05",
+ "gerado_em": "2026-12-09 13:06:16",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -240,6 +240,19 @@
     "sha256": "39017e0df2f8afd6d8b3eea7e77358dcd8b45050674edf2262ad970b427f430f",
     "tamanho": 18713,
     "versao": "1.1.1"
+   }
+  },
+  "efeitos_sonoros": {
+   "1": {
+    "arquivo": "efeitos_sonoros/1.1.0.pack",
+    "conteudo": "06e1ccfcf3ba14b79c8dc8a937c248e8c8bde3d107eca36735bd0e7f8489e966",
+    "notas": "1.1.0: +8 efeitos de colagem documental (papel rasgando, carimbo, caneta, maquina de escrever, pagina, obturador, papel amassando, ziper)",
+    "publicada_em": "2026-12-09",
+    "requer": [],
+    "revogadas": [],
+    "sha256": "327dc434730edb73fc3c9e295fc52d5474d8974cb6dca1feb1853e7708ba752b",
+    "tamanho": 5970,
+    "versao": "1.1.0"
    }
   },
   "facebook_uploader": {
@@ -858,5 +871,5 @@
    }
   }
  },
- "serie": 547
+ "serie": 548
 }
