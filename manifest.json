@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09 16:30:56",
+ "gerado_em": "2026-12-09 16:48:31",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -679,15 +679,15 @@
   },
   "roteiro": {
    "1": {
-    "arquivo": "roteiro/1.4.0.pack",
-    "conteudo": "6b730c0f3f2b505b2032997cfe11df46d83b8c6ec68bfdc762aa306e74092358",
-    "notas": "1.4.0: final com recompensa obrigatorio + chamada (CTA) configuravel: instrucoes_final(cta, tipo) e revisar_final(texto, titulo, lang, cta) que reescreve so' o fim quando ele nao paga o gancho",
+    "arquivo": "roteiro/1.4.1.pack",
+    "conteudo": "441e6ed65ce40e1d25524ccc0e8e20c440ad7159e9c43a71d565948540e19a58",
+    "notas": "1.4.1: revisar_final reescreve o trecho final inteiro (sem frase solta antes da recompensa)",
     "publicada_em": "2026-12-09",
     "requer": [],
     "revogadas": [],
-    "sha256": "c768be2cd62cdde43b1a0960849d3f8485664b31d618ca82206b3a1246b4a6e5",
-    "tamanho": 26230,
-    "versao": "1.4.0"
+    "sha256": "608b10f7213108abff47a58c034d796ae5e69d3a6d0ed4907440516a1ed60fc8",
+    "tamanho": 26312,
+    "versao": "1.4.1"
    }
   },
   "separar_audio": {
@@ -884,5 +884,5 @@
    }
   }
  },
- "serie": 554
+ "serie": 555
 }
