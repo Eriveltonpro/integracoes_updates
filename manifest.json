@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10 11:58:38",
+ "gerado_em": "2026-12-10 12:05:08",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -382,15 +382,15 @@
   },
   "hash_eliminator": {
    "1": {
-    "arquivo": "hash_eliminator/1.0.0.pack",
-    "conteudo": "c36129c7c0290ae52fb1ea65102d480b587d681693ff5162f7a72de5f0b70a5e",
-    "notas": "1.0.0 (10/12/2026): nasce do motor do Hash Eliminator (hash_engine.limpar_hash): copia + 64 bytes aleatorios = MD5 novo, original intacto. Opcional metadados=True: tira metadados/capitulos por ffmpeg -c copy (sem reencode, sem CPU pesada); ffmpeg falhou = segue so' com a troca de bytes e devolve aviso. progress_cb(pct, texto), cancel_event, ErroHash/Cancelado.",
+    "arquivo": "hash_eliminator/1.0.1.pack",
+    "conteudo": "b8c0d42f15669de74d9d72845b1047f4559047a056dcdac5afb246a7b8702875",
+    "notas": "1.0.1: aceita audio (mp3, wav, m4a, aac, flac, ogg, opus) para musica baixada; ffmpeg mapeia video opcional.",
     "publicada_em": "2026-12-10",
     "requer": [],
     "revogadas": [],
-    "sha256": "bd32b3ddb054f57970077863c919c32021b15ee5a82e46a9aec75d0aa7154698",
-    "tamanho": 2992,
-    "versao": "1.0.0"
+    "sha256": "500f38c92e81505919621515d7703a651e507853474bdb05b9d1cfb0dc08c09a",
+    "tamanho": 3069,
+    "versao": "1.0.1"
    }
   },
   "heygen": {
@@ -897,5 +897,5 @@
    }
   }
  },
- "serie": 559
+ "serie": 560
 }
