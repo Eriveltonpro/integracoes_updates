@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10 18:46:29",
+ "gerado_em": "2026-12-10 19:03:57",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -660,15 +660,15 @@
   },
   "pronuncias": {
    "1": {
-    "arquivo": "pronuncias/1.0.2.pack",
-    "conteudo": "ce4e6637f88f25c278a2421b7ce1da614e7e4b2c5a92ea6ff68886e0d1c21576",
-    "notas": "siglas soletradas com hifen: sem pausa entre letras",
-    "publicada_em": "2026-12-09",
+    "arquivo": "pronuncias/1.0.3.pack",
+    "conteudo": "d0864461c7c7507e086a26bc5dcd21c9e198ea932d80b5a73687412a8442756a",
+    "notas": "",
+    "publicada_em": "2026-12-10",
     "requer": [],
     "revogadas": [],
-    "sha256": "aceff5fcaadee294f2253c548d6ba7dfbb2ba243792cd1e0ebc7a68eef81ee09",
-    "tamanho": 69584,
-    "versao": "1.0.2"
+    "sha256": "b4a84aeda8efd8311b769d04ebf57d813b6e71fd356f6a186b31f16e877913e7",
+    "tamanho": 69770,
+    "versao": "1.0.3"
    }
   },
   "remover_fundo": {
@@ -820,19 +820,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.83.pack",
-    "conteudo": "93307760c5a73eeb4183c82f2437d5c0b46bf52a91bbfe16eaf672c971bce745",
-    "notas": "siglas soletradas com hifen: sem pausa entre letras",
-    "publicada_em": "2026-12-09",
+    "arquivo": "tts_likepoints/1.4.84.pack",
+    "conteudo": "cbe6e80b0d1acae8c9c8b36065892bda9e5ef2ec276538428a84d87a67e79351",
+    "notas": "",
+    "publicada_em": "2026-12-10",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "8867f77275ad5409e18a273ecf819b405032d0ae9b32ef7ef03430127395edb6",
-    "tamanho": 183004,
-    "versao": "1.4.83"
+    "sha256": "3207255f2b8308a8536f8e749c98b27c0b4b89249ac314f4d10de5568751ea13",
+    "tamanho": 183249,
+    "versao": "1.4.84"
    }
   },
   "verificar_canal": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 566
+ "serie": 567
 }
