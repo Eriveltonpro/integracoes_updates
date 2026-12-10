@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10 17:28:40",
+ "gerado_em": "2026-12-10 17:58:40",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -588,15 +588,15 @@
   },
   "orquestra": {
    "1": {
-    "arquivo": "orquestra/1.1.0.pack",
-    "conteudo": "97b860ad47d971ad07a46c3c8792730d661c57475a4ffb91aee7b85507d37273",
+    "arquivo": "orquestra/1.2.0.pack",
+    "conteudo": "5524562e8bd9d5aaa8f43e63700ac5235778ef0fa9cf494872392e260ca0f15e",
     "notas": "",
     "publicada_em": "2026-12-10",
     "requer": [],
     "revogadas": [],
-    "sha256": "b57fdd7786a34c639475df7256409c6e130b5809cd65123581763c5d999fac8f",
-    "tamanho": 33190,
-    "versao": "1.1.0"
+    "sha256": "182b783d79860b143c1c16e76d1a8dd82f52cbae1d72fa66ef254ffc101a4fae",
+    "tamanho": 33738,
+    "versao": "1.2.0"
    }
   },
   "personalizar_canal": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 563
+ "serie": 564
 }
