@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10 16:57:58",
+ "gerado_em": "2026-12-10 17:28:40",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -588,15 +588,15 @@
   },
   "orquestra": {
    "1": {
-    "arquivo": "orquestra/1.0.0.pack",
-    "conteudo": "36851ea7cabb8c1166c564ac60fa3314644921aaae7af4c1faa646af0b979cdd",
-    "notas": "1.0.0 (10/12/2026): sintaxe [i]/[v] + motor ([gpt] [nano] [flow] [muse] [grok] [gemini] [vids] [local]) + personagem ([ana], [+ana] salva) + [9:16]/[10s]; uma linha = um pedido; linha [i]...[v]... anima a imagem pronta. Contas por papel (Flow video na conta principal, imagens nas de convite) em rodizio; sem credito/travada/login = conta descansa e vai a proxima; recusa/motor fora = proximo motor da escada. Imagem animada vai para _lixeira (restaurar). Personagens em %LOCALAPPDATA%\\LikePoints\\orquestra\\ingredientes (copia, compartilhada entre apps). Manifesto orquestra.json na pasta = Retomar pula o pronto. conferir() mostra o plano sem gastar. distribuir() poe ChatGPT no comeco e no fim e o motor barato no meio. So stdlib; nao importa kit: o app passa os procuradores que ja carregou.",
+    "arquivo": "orquestra/1.1.0.pack",
+    "conteudo": "97b860ad47d971ad07a46c3c8792730d661c57475a4ffb91aee7b85507d37273",
+    "notas": "",
     "publicada_em": "2026-12-10",
     "requer": [],
     "revogadas": [],
-    "sha256": "79007dc9bdf1b482e6c92702868ef17d9a42b1e7cccc79d55cd6c0f3ecbe3d19",
-    "tamanho": 10562,
-    "versao": "1.0.0"
+    "sha256": "b57fdd7786a34c639475df7256409c6e130b5809cd65123581763c5d999fac8f",
+    "tamanho": 33190,
+    "versao": "1.1.0"
    }
   },
   "personalizar_canal": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 562
+ "serie": 563
 }
