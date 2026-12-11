@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11 18:57:19",
+ "gerado_em": "2026-12-11 20:49:36",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -116,17 +116,17 @@
   },
   "bilibili_uploader": {
    "1": {
-    "arquivo": "bilibili_uploader/1.0.6.pack",
-    "conteudo": "bbedc93feea42ac2e6a1b814c57605d5b09a684216f7a9c3f9047338e97388c8",
+    "arquivo": "bilibili_uploader/1.0.7.pack",
+    "conteudo": "ae2769d9db2e223da8bf6eb024f9414d22864a0b2366d75dc046a08dcb1c2b46",
     "notas": "",
-    "publicada_em": "2026-12-08",
+    "publicada_em": "2026-12-11",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "3c03e3f5602f88f49263d489766e1fcdad0c2489cbb978b18d3da6143337cf51",
-    "tamanho": 32272,
-    "versao": "1.0.6"
+    "sha256": "8ba7b58198a9bec64f9c62eb3291c1f668892b19c9e33e1aef909defa557d9e4",
+    "tamanho": 33085,
+    "versao": "1.0.7"
    }
   },
   "bonecos_palito": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 570
+ "serie": 571
 }
