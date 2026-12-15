@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15 12:18:40",
+ "gerado_em": "2026-12-15 12:21:30",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.9.pack",
-    "conteudo": "29c59aa35f5fa2f941a2bd38b6e2a7580118dec23b4a3cfddbd6fbebe18a51e7",
+    "arquivo": "assistente_chat/1.0.10.pack",
+    "conteudo": "06a6d8ddce5600782f03516596fd9b8bbbeb282dca2e12109aabb9f1590d6fa9",
     "notas": "",
     "publicada_em": "2026-12-15",
     "requer": [],
     "revogadas": [],
-    "sha256": "12e88677ef86e679c38eec30769c06ce1a44d01826a86cba5c5493c1c5bbf868",
-    "tamanho": 118382,
-    "versao": "1.0.9"
+    "sha256": "cf21210ec318b8ac7a6a8def6fd33fd1ac240bb3ef531a1595fa12b8a88e2416",
+    "tamanho": 119042,
+    "versao": "1.0.10"
    }
   },
   "auth_login": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 579
+ "serie": 580
 }
