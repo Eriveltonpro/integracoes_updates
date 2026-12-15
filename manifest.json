@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15 11:34:51",
+ "gerado_em": "2026-12-15 12:07:35",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.7.pack",
-    "conteudo": "d75c8bdefe0e38a0acb1af5c7dce20d0f0febf64f4fed86be47ee18d636a16bb",
-    "notas": "Deteccao do Claude Code e do Codex no PC do cliente: antes so' olhava o PATH do app e 2 pastas, e quem tinha Claude instalado pelo app Claude Desktop ou Codex pelo npm via 'IA:' so' com Automatico/IA da conta. Agora procura tambem no PATH salvo do Windows (app aberto por atalho/updater herda PATH velho), %APPDATA%\\npm\\codex.cmd, ~/.claude/local, o claude.exe que vem com o Claude Desktop (%APPDATA%\\Claude\\claude-code e pasta MSIX) e o Codex da Store pelo Get-AppxPackage quando o registro nao tem a chave (powershell por caminho completo).",
+    "arquivo": "assistente_chat/1.0.8.pack",
+    "conteudo": "f568501ed9ea6ef0229eb01fc7ec8829dc4397db694a46362f85dc5a1c93d958",
+    "notas": "Claude Code e Codex instalados como extensao do VS Code, Cursor, Windsurf, Antigravity, Trae, Kiro ou VSCodium agora sao achados (exe dentro da pasta da extensao: anthropic.claude-code-*/resources/native-binary/claude.exe e openai.chatgpt-*/bin/windows-x86_64/codex.exe). Cliente 1.4.9 tinha o Claude aberto e o log dizia claude=- codex=-.",
     "publicada_em": "2026-12-15",
     "requer": [],
     "revogadas": [],
-    "sha256": "894be800adf148e5d36070c15f14780b047a585a08550ee48a04c555c0423559",
-    "tamanho": 117764,
-    "versao": "1.0.7"
+    "sha256": "1915750fb605d592b0681b548c9bc6b5f4c40ad147ddd9c55b5f40ec8b6dd102",
+    "tamanho": 118038,
+    "versao": "1.0.8"
    }
   },
   "auth_login": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 577
+ "serie": 578
 }
