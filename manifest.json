@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12 07:59:13",
+ "gerado_em": "2026-12-15 11:34:51",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.6.pack",
-    "conteudo": "65784135e4a359b3f1088e7c1e8a7c3e29aa0e5b2b9cce629e24120d69cd56aa",
-    "notas": "",
-    "publicada_em": "2026-12-12",
+    "arquivo": "assistente_chat/1.0.7.pack",
+    "conteudo": "d75c8bdefe0e38a0acb1af5c7dce20d0f0febf64f4fed86be47ee18d636a16bb",
+    "notas": "Deteccao do Claude Code e do Codex no PC do cliente: antes so' olhava o PATH do app e 2 pastas, e quem tinha Claude instalado pelo app Claude Desktop ou Codex pelo npm via 'IA:' so' com Automatico/IA da conta. Agora procura tambem no PATH salvo do Windows (app aberto por atalho/updater herda PATH velho), %APPDATA%\\npm\\codex.cmd, ~/.claude/local, o claude.exe que vem com o Claude Desktop (%APPDATA%\\Claude\\claude-code e pasta MSIX) e o Codex da Store pelo Get-AppxPackage quando o registro nao tem a chave (powershell por caminho completo).",
+    "publicada_em": "2026-12-15",
     "requer": [],
     "revogadas": [],
-    "sha256": "36a22c6a93759040d05f07f77c9fbfb8a67a208b2b53a9ee9f6a7d145af39a42",
-    "tamanho": 117090,
-    "versao": "1.0.6"
+    "sha256": "894be800adf148e5d36070c15f14780b047a585a08550ee48a04c555c0423559",
+    "tamanho": 117764,
+    "versao": "1.0.7"
    }
   },
   "auth_login": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 576
+ "serie": 577
 }
