@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15 12:30:17",
+ "gerado_em": "2026-12-15 12:42:15",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -214,6 +214,23 @@
     "sha256": "ccce15714572aeb80ea84e421dcaeefacc4e0d477521ef89f0f20863586ae9e0",
     "tamanho": 25633,
     "versao": "1.0.6"
+   }
+  },
+  "conectar_ia": {
+   "1": {
+    "arquivo": "conectar_ia/1.0.1.pack",
+    "conteudo": "60d192a6c27e3825982600d9aaf3855b9892f9ddf6b3c25c8feaaf44479e4ac4",
+    "notas": "1.0.1: a ponte (<App>MCP.exe) grava <LOCALAPPDATA>/LikePoints/mcp/<nome>-ponte.log (aberta pelo Claude, initialize/tools-list, erros, fechada); mcpkit.diagnostico(nome) devolve o lado do Claude de computador pro relatorio de erros: ponte existe no disco, arquivo da ponte, Claude instalado (app/loja), cada claude_desktop_config.json (servidores, entrada do app sem env, command existe) e linhas do app/erro nos logs mcp*.log do Claude. 1.0.0: padrao tirado do Editor Like Points, Fluxo Musical e Like Points App. Servidor MCP Streamable HTTP (JSON, sem SSE) em POST /mcp com Bearer do computador; instrucoes/descricoes/guia vem de api/auth/<app>_mcp.php (McpEnsino) com copia no programa; ferramentas padrao guia_do_programa, como_fazer, mostrar_programa (+ chamar_api opcional); rotas /api/conectar_ia (dados, novo, ligar/<ia>, estado) e /auth/conectar_ia.js (botao destacado [data-conectar-ia], janela, 6 idiomas, bolinha verde, evento conectar-ia:mudou, recolhe bandeiras quando o topo aperta); liga sozinho em Claude Code (CLI ou .claude.json), Codex (config.toml), Cursor (mcp.json), Antigravity (mcp_config.json) e Claude de computador pela ponte stdio (<App>MCP.exe feito de mcpkit/ponte.py, le LikePoints/mcp/<nome>.json e abre o programa se estiver fechado).",
+    "publicada_em": "2026-12-15",
+    "requer": [
+     "flask",
+     "requests",
+     "psutil"
+    ],
+    "revogadas": [],
+    "sha256": "0e4af94d4fb619a109d0858ec78ed9fd682e11b57c39eb2fb6eac0b547e372aa",
+    "tamanho": 31525,
+    "versao": "1.0.1"
    }
   },
   "dados_reais": {
@@ -910,5 +927,5 @@
    }
   }
  },
- "serie": 581
+ "serie": 582
 }
