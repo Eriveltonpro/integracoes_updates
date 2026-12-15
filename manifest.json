@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15 12:07:35",
+ "gerado_em": "2026-12-15 12:18:40",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.8.pack",
-    "conteudo": "f568501ed9ea6ef0229eb01fc7ec8829dc4397db694a46362f85dc5a1c93d958",
-    "notas": "Claude Code e Codex instalados como extensao do VS Code, Cursor, Windsurf, Antigravity, Trae, Kiro ou VSCodium agora sao achados (exe dentro da pasta da extensao: anthropic.claude-code-*/resources/native-binary/claude.exe e openai.chatgpt-*/bin/windows-x86_64/codex.exe). Cliente 1.4.9 tinha o Claude aberto e o log dizia claude=- codex=-.",
+    "arquivo": "assistente_chat/1.0.9.pack",
+    "conteudo": "29c59aa35f5fa2f941a2bd38b6e2a7580118dec23b4a3cfddbd6fbebe18a51e7",
+    "notas": "",
     "publicada_em": "2026-12-15",
     "requer": [],
     "revogadas": [],
-    "sha256": "1915750fb605d592b0681b548c9bc6b5f4c40ad147ddd9c55b5f40ec8b6dd102",
-    "tamanho": 118038,
-    "versao": "1.0.8"
+    "sha256": "12e88677ef86e679c38eec30769c06ce1a44d01826a86cba5c5493c1c5bbf868",
+    "tamanho": 118382,
+    "versao": "1.0.9"
    }
   },
   "auth_login": {
@@ -910,5 +910,5 @@
    }
   }
  },
- "serie": 578
+ "serie": 579
 }
