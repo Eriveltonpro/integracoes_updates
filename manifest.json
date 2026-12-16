@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16 11:49:21",
+ "gerado_em": "2026-12-16 11:56:12",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -319,10 +319,10 @@
   },
   "flow": {
    "1": {
-    "arquivo": "flow/1.0.78.pack",
-    "conteudo": "835d402d32c69f60ce127a50d9e838946dab6765ed8a95135712bd9d0c22b5f9",
+    "arquivo": "flow/1.0.79.pack",
+    "conteudo": "c60084b97a823bfdb78d2b6865784e7f5a4a9068a8f2a777a809beeec351091b",
     "notas": "",
-    "publicada_em": "2026-12-15",
+    "publicada_em": "2026-12-16",
     "requer": [
      "selenium",
      "requests",
@@ -330,9 +330,9 @@
      "websocket"
     ],
     "revogadas": [],
-    "sha256": "c5f74a58fd72ac7ef7307abdc8a80a96f80a502477a669bf094aeb1d95294a72",
-    "tamanho": 219155,
-    "versao": "1.0.78"
+    "sha256": "4995f8380fa8b0dcff31982448b3e33977afb1444306cad3f9ba86d6ad256403",
+    "tamanho": 220143,
+    "versao": "1.0.79"
    }
   },
   "flow_music": {
@@ -927,5 +927,5 @@
    }
   }
  },
- "serie": 585
+ "serie": 586
 }
