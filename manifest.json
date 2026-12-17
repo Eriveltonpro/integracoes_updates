@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 10:51:25",
+ "gerado_em": "2026-12-17 10:55:33",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.13.pack",
-    "conteudo": "a0f9c52b80b9b09822813d77ce4a3ffa37b100ef4d08780624351fecd4e3e20c",
-    "notas": "tarefa longa nao derruba Codex/Claude; consulta repetida espera; retoma em vez de refazer",
+    "arquivo": "assistente_chat/1.0.14.pack",
+    "conteudo": "77065c7c64054c85bca80d91b81c5dd76fefeee86db53480bdc40351c4ddb361",
+    "notas": "nao para no meio: segue acompanhando a tarefa e retoma 3x se cair",
     "publicada_em": "2026-12-17",
     "requer": [],
     "revogadas": [],
-    "sha256": "4bf3a3b310627cc7f14525af67a3a06461d21f9ae55bfd40b8aa909ef7fd4b9a",
-    "tamanho": 123557,
-    "versao": "1.0.13"
+    "sha256": "9a8e422425bed3b7388a5d2ff73da214b187a0963c34808ae6d30a0fa928206f",
+    "tamanho": 124982,
+    "versao": "1.0.14"
    }
   },
   "auth_login": {
@@ -927,5 +927,5 @@
    }
   }
  },
- "serie": 592
+ "serie": 593
 }
