@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 10:55:33",
+ "gerado_em": "2026-12-17 16:33:09",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.14.pack",
-    "conteudo": "77065c7c64054c85bca80d91b81c5dd76fefeee86db53480bdc40351c4ddb361",
-    "notas": "nao para no meio: segue acompanhando a tarefa e retoma 3x se cair",
+    "arquivo": "assistente_chat/1.0.15.pack",
+    "conteudo": "dfc11c3209f8648a80158bb8250f91b60322c340a7ece4c7bb98b5fa8a280799",
+    "notas": "Claude/Codex fora da conta: aviso claro + Entrar de um clique",
     "publicada_em": "2026-12-17",
     "requer": [],
     "revogadas": [],
-    "sha256": "9a8e422425bed3b7388a5d2ff73da214b187a0963c34808ae6d30a0fa928206f",
-    "tamanho": 124982,
-    "versao": "1.0.14"
+    "sha256": "a469957252f6fa29aa15dac25984ab8db9f66c2b4bce80c37a6d1f0310514e86",
+    "tamanho": 130715,
+    "versao": "1.0.15"
    }
   },
   "auth_login": {
@@ -927,5 +927,5 @@
    }
   }
  },
- "serie": 593
+ "serie": 594
 }
