@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 18:03:43",
+ "gerado_em": "2026-12-17 18:32:02",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -692,15 +692,15 @@
   },
   "pronuncias": {
    "1": {
-    "arquivo": "pronuncias/1.0.4.pack",
-    "conteudo": "b990e9cdb2d8554def1a808500632ec9b7cc47bf978728bf63e10a1fc4d935ed",
-    "notas": "",
-    "publicada_em": "2026-12-11",
+    "arquivo": "pronuncias/1.0.5.pack",
+    "conteudo": "1858088f3f1a832beb5609a199e66908455e6a986acf7bfcb6b3977190fd6654",
+    "notas": "termo Works Finder",
+    "publicada_em": "2026-12-17",
     "requer": [],
     "revogadas": [],
-    "sha256": "50e7a08185939c91335abc3fcff7b9795df1856fa16b39a51bc8a27b1008ec3e",
-    "tamanho": 70400,
-    "versao": "1.0.4"
+    "sha256": "260ba31ac78e7c95922cc1b7b0a903a98c76f3aba839b33284b236d9fbd152ba",
+    "tamanho": 70560,
+    "versao": "1.0.5"
    }
   },
   "remover_fundo": {
@@ -852,19 +852,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.85.pack",
-    "conteudo": "38e4c9f48a8d2a5265e03489b478237995525617fbc8e5e2293ca2037e340038",
-    "notas": "",
-    "publicada_em": "2026-12-11",
+    "arquivo": "tts_likepoints/1.4.86.pack",
+    "conteudo": "ea4f0f6f13e3457c9f09f39e403b81b74826289d4880f617b65a0652d4201538",
+    "notas": "termo Works Finder",
+    "publicada_em": "2026-12-17",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "79fa461202bb0bd030a7d3b46e2279871d98e2b404da940d00002a96ef75a472",
-    "tamanho": 183834,
-    "versao": "1.4.85"
+    "sha256": "26b81198b9c421ac560fc8d481f8d10722fdc93cbdfbd11201cafd3cb0481a1d",
+    "tamanho": 184023,
+    "versao": "1.4.86"
    }
   },
   "verificar_canal": {
@@ -942,5 +942,5 @@
    }
   }
  },
- "serie": 598
+ "serie": 599
 }
