@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 09:33:25",
+ "gerado_em": "2026-12-17 09:38:49",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -174,18 +174,18 @@
   },
   "chatgpt_imagens": {
    "1": {
-    "arquivo": "chatgpt_imagens/1.6.16.pack",
-    "conteudo": "8c4f3de4d73815a2cac76dc49992f1aac1bb34a368fcb491a6fd7dee58b9e2b4",
-    "notas": "limite do ChatGPT reconhecido; sem insistir em loop",
-    "publicada_em": "2026-12-04",
+    "arquivo": "chatgpt_imagens/1.6.17.pack",
+    "conteudo": "a5168ecf871782565c245c0098a4fba454fa026ffb7875590e08967428c01a9d",
+    "notas": "janela do Chrome nunca pula na frente: plano B fica atras das outras, sem foco (usa core/janela_quieta do app)",
+    "publicada_em": "2026-12-17",
     "requer": [
      "selenium",
      "PIL"
     ],
     "revogadas": [],
-    "sha256": "75631cc8d887f0923b0d9ea2855f96da57dbc6193c47e49b545e847111f3f379",
-    "tamanho": 49182,
-    "versao": "1.6.16"
+    "sha256": "9cbfb475933b89836e2b9a7f99edebb4f15e9d96bac4e0e755d800bffcce1f35",
+    "tamanho": 49292,
+    "versao": "1.6.17"
    }
   },
   "comfyui_imagens": {
@@ -927,5 +927,5 @@
    }
   }
  },
- "serie": 589
+ "serie": 590
 }
