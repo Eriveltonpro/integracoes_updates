@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 09:38:49",
+ "gerado_em": "2026-12-17 09:40:39",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -912,20 +912,20 @@
   },
   "youtube_uploader": {
    "1": {
-    "arquivo": "youtube_uploader/1.0.36.pack",
-    "conteudo": "ff3b0f00b8b28c7b7407798a79bc63fcc06707a570a4de375889089eff0df6d7",
-    "notas": "",
-    "publicada_em": "2026-12-11",
+    "arquivo": "youtube_uploader/1.0.37.pack",
+    "conteudo": "aaa7abfdd8a6a8b57c45376ec0bfbb4fcc670b78f4bda5021fb933bdc1a1e633",
+    "notas": "janela do Chrome nunca pula na frente: plano B fica atras das outras, sem foco; identidade/login traz pra frente (usa core/janela_quieta do app)",
+    "publicada_em": "2026-12-17",
     "requer": [
      "selenium",
      "requests"
     ],
     "revogadas": [],
-    "sha256": "a8f7084c8253d0a7a7f0b693f7db8f2f800c2b0867da642196da860cf86e6e3d",
-    "tamanho": 134500,
-    "versao": "1.0.36"
+    "sha256": "8f3333966a88b86cbc90aa743a05bb5aceb8a59de3e57053beabe59e41fdc458",
+    "tamanho": 134667,
+    "versao": "1.0.37"
    }
   }
  },
- "serie": 590
+ "serie": 591
 }
