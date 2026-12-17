@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 17:40:24",
+ "gerado_em": "2026-12-17 17:53:40",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -722,15 +722,15 @@
   },
   "roteiro": {
    "1": {
-    "arquivo": "roteiro/1.4.1.pack",
-    "conteudo": "441e6ed65ce40e1d25524ccc0e8e20c440ad7159e9c43a71d565948540e19a58",
-    "notas": "1.4.1: revisar_final reescreve o trecho final inteiro (sem frase solta antes da recompensa)",
-    "publicada_em": "2026-12-09",
+    "arquivo": "roteiro/1.4.2.pack",
+    "conteudo": "965a00777c6d123531f350c0784fb1aa8d3925eb4b88ee858f1f490884ad7360",
+    "notas": "roteiro longo nao reconta capitulos (video saia com a lista 2x); final revisado nao duplica o comeco",
+    "publicada_em": "2026-12-17",
     "requer": [],
     "revogadas": [],
-    "sha256": "608b10f7213108abff47a58c034d796ae5e69d3a6d0ed4907440516a1ed60fc8",
-    "tamanho": 26312,
-    "versao": "1.4.1"
+    "sha256": "a8413f1737e57162ddc19d299e482e47903050d8a8285b8f597a10cfac5051f4",
+    "tamanho": 27167,
+    "versao": "1.4.2"
    }
   },
   "separar_audio": {
@@ -927,5 +927,5 @@
    }
   }
  },
- "serie": 595
+ "serie": 596
 }
