@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20 20:42:27",
+ "gerado_em": "2026-12-20 20:42:55",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -263,15 +263,15 @@
   },
   "dicas_jogos": {
    "1": {
-    "arquivo": "dicas_jogos/1.0.0.pack",
-    "conteudo": "642a8b24f0531cd7684e0f7e831ec9e9cffb6a83b38af1a3276d463a07f77fc7",
-    "notas": "1.0.0: faixa enquanto renderiza, jogue X (lista do site, link no navegador padrao)",
+    "arquivo": "dicas_jogos/1.0.1.pack",
+    "conteudo": "197d16003624ec5c308900175ac4abd7d5e12915735026eba751a38372ebdbbf",
+    "notas": "1.0.1: botao Nao mostrar mais",
     "publicada_em": "2026-12-20",
     "requer": [],
     "revogadas": [],
-    "sha256": "f0a34f1e9233020b36cb4e5ccc5c8c3da4005d1c71eba742f531559d9d16c450",
-    "tamanho": 6062,
-    "versao": "1.0.0"
+    "sha256": "f2994a3224ef28a162d995e561b0a66d91c2ec5d314155286ffb5a95930597e4",
+    "tamanho": 6552,
+    "versao": "1.0.1"
    }
   },
   "digitacao_voz": {
@@ -955,5 +955,5 @@
    }
   }
  },
- "serie": 611
+ "serie": 612
 }
