@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17 18:32:02",
+ "gerado_em": "2026-12-20 07:26:03",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -131,17 +131,17 @@
   },
   "bonecos_3d": {
    "1": {
-    "arquivo": "bonecos_3d/1.0.1.pack",
-    "conteudo": "fd01acbe9131d9f0836da147ecb4760a6a9e6c865bbff3b2fd7aef0b219774ef",
-    "notas": "1.0.1: camera ombro vira over-the-shoulder de verdade (atras do ombro do protagonista olhando o outro; sozinho vira close); no close/detalhe some quem estiver entre a camera e o protagonista (antes tronco gigante tapava a tela). 1.0.0 (17/12/2026): three.js r170 (MIT) no Chrome do PC sem janela (--headless=new, CDP por websocket-client, placa via ANGLE d3d11; sem placa cai no SwiftShader). 17 lugares, 41 acoes com cotovelo/joelho, 9 cameras, 7 movimentos, rostos, objetos na mao e no chao, HUD contador por dia, cartao de celular com numero, efeitos (impacto, velocidade, sonho, flash), 2 planos por cena (corte). planejar(): IA escolhe lugares por trecho e depois a cena de cada fala; consertar_trechos e variar() garantem em codigo: trecho vizinho em outro lugar, minimo de lugares, cena vizinha sem mesma acao/camera, mornas <= 1 a cada 5. variedade() devolve os numeros.",
-    "publicada_em": "2026-12-17",
+    "arquivo": "bonecos_3d/1.0.2.pack",
+    "conteudo": "00eb02bdd3e06a85d011e0508366a8858396e064dd3a21a31b07ee42fd0a9a66",
+    "notas": "",
+    "publicada_em": "2026-12-20",
     "requer": [
      "websocket"
     ],
     "revogadas": [],
-    "sha256": "b09b471c488edb8d9b34b4060387371f8095872c1894d54557ab23aa4bd72285",
-    "tamanho": 255607,
-    "versao": "1.0.1"
+    "sha256": "317d41718e03907098250df502e3f3e896eab3ed0466b86478fd7be6d83e78b0",
+    "tamanho": 256342,
+    "versao": "1.0.2"
    }
   },
   "bonecos_palito": {
@@ -942,5 +942,5 @@
    }
   }
  },
- "serie": 599
+ "serie": 600
 }
