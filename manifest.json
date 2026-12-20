@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20 07:26:03",
+ "gerado_em": "2026-12-20 07:46:34",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.17.pack",
-    "conteudo": "e62255caa5f6b437a71dccc605d530c5f0d08d70c8f053557ed667b275a9ca23",
-    "notas": "",
-    "publicada_em": "2026-12-17",
+    "arquivo": "assistente_chat/1.0.18.pack",
+    "conteudo": "ee036af0a886c1f4aa731c22ec4c615911110cc9ce81a7a87ee5e88d4544aecb",
+    "notas": "1.0.18: microfone no chat do assistente (digitar por voz, Web Speech com reserva gravada e transcricao local da casa)",
+    "publicada_em": "2026-12-20",
     "requer": [],
     "revogadas": [],
-    "sha256": "d99c7c275a0f03b1f27e1ff5da040f4d680d05191e39d0461cb2a2d23b2e71d6",
-    "tamanho": 133020,
-    "versao": "1.0.17"
+    "sha256": "259f7b712318030900a994e59664e9535748aba745bcbb1eb8bb037734219bbe",
+    "tamanho": 142167,
+    "versao": "1.0.18"
    }
   },
   "auth_login": {
@@ -942,5 +942,5 @@
    }
   }
  },
- "serie": 600
+ "serie": 601
 }
