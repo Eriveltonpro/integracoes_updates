@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20 07:52:45",
+ "gerado_em": "2026-12-20 08:02:55",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.19.pack",
-    "conteudo": "ca5ff1e88ec6a01bca32e9b9d2e852364e9021c2191a5a19156f113f627ad9e8",
-    "notas": "1.0.19: microfone solto para app com chat proprio (instalar_ditado + ChatkitMic.ligar)",
+    "arquivo": "assistente_chat/1.0.20.pack",
+    "conteudo": "d8aa68195ba2f8ace77c512937205156e2c101055d3a50644e3da8fd0a50557d",
+    "notas": "1.0.20: varios projetos (lista de conversas, projetos_listar/projeto_pedir), menos voltas (guia repetido, espera longa), pergunta simples rapida",
     "publicada_em": "2026-12-20",
     "requer": [],
     "revogadas": [],
-    "sha256": "3b5aadb8074ae8127b003957edd9f6b15c71ad2601e233c26336c986ab728f6a",
-    "tamanho": 142563,
-    "versao": "1.0.19"
+    "sha256": "396ce52bedace72edb26c4a7f7eb550760d5352e94b73155edeb97a696da169c",
+    "tamanho": 147302,
+    "versao": "1.0.20"
    }
   },
   "auth_login": {
@@ -942,5 +942,5 @@
    }
   }
  },
- "serie": 602
+ "serie": 603
 }
