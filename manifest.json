@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20 18:55:07",
+ "gerado_em": "2026-12-20 19:30:21",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -131,17 +131,17 @@
   },
   "bonecos_3d": {
    "1": {
-    "arquivo": "bonecos_3d/1.0.7.pack",
-    "conteudo": "76e896b5d6dafe50a0d3212073d0f634d06dcc413b30dd2164b3b38954b37b3a",
+    "arquivo": "bonecos_3d/1.0.8.pack",
+    "conteudo": "cab004cbf240f1a57402ea9def76fb4e94b1357d0241ed377ab01c84c7153a70",
     "notas": "",
     "publicada_em": "2026-12-20",
     "requer": [
      "websocket"
     ],
     "revogadas": [],
-    "sha256": "5e34a6350d8c52d5b6a8ec37b7deccfb07b7f5f838e0378696d0465e31a55f0c",
-    "tamanho": 257644,
-    "versao": "1.0.7"
+    "sha256": "eecebb95c9185c6f799b77e084c41074a16095be2cf9f3885fd1cdbbdbeb8b3f",
+    "tamanho": 258479,
+    "versao": "1.0.8"
    }
   },
   "bonecos_palito": {
@@ -942,5 +942,5 @@
    }
   }
  },
- "serie": 609
+ "serie": 610
 }
