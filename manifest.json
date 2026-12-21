@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21 09:24:42",
+ "gerado_em": "2026-12-21 09:35:27",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -716,6 +716,19 @@
     "versao": "1.0.5"
    }
   },
+  "proxy_gratis": {
+   "1": {
+    "arquivo": "proxy_gratis/1.0.1.pack",
+    "conteudo": "d7eb0b1fada9a285616fbb5d88b6f2dae204debcaaa7a6661f9caf9fab267078",
+    "notas": "1.0.0 (21/12/2026): nasce do proxy_pool.py (copiado em Jump_cut, Dublador, Viral Studio, Viral Time Stamp, Transcript Mass). 12 fontes, validacao paralela, cache de proxies bons em disco (pasta do app), lista negra com validade, proxy manual do cliente primeiro, Bloqueio (memoria de 'este IP esta bloqueado ate X' para nao martelar o IP direto).",
+    "publicada_em": "2026-12-21",
+    "requer": [],
+    "revogadas": [],
+    "sha256": "3c12fce289f4deccd18bd83105da2cde5d1e2fa8878c2dbbb2445620fd9194e3",
+    "tamanho": 4477,
+    "versao": "1.0.1"
+   }
+  },
   "remover_fundo": {
    "1": {
     "arquivo": "remover_fundo/1.1.0.pack",
@@ -955,5 +968,5 @@
    }
   }
  },
- "serie": 614
+ "serie": 615
 }
