@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21 09:35:27",
+ "gerado_em": "2026-12-21 11:08:53",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -878,19 +878,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.86.pack",
-    "conteudo": "ea4f0f6f13e3457c9f09f39e403b81b74826289d4880f617b65a0652d4201538",
-    "notas": "termo Works Finder",
-    "publicada_em": "2026-12-17",
+    "arquivo": "tts_likepoints/1.4.87.pack",
+    "conteudo": "1a656599b21d23cde80401cfb96d119b833e712f4bfa7f7d7d4f770af48bec28",
+    "notas": "remove estalos nas emendas dos blocos de audio (rampa suavizada nas bordas e adeclick ao juntar MP3)",
+    "publicada_em": "2026-12-21",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "26b81198b9c421ac560fc8d481f8d10722fdc93cbdfbd11201cafd3cb0481a1d",
-    "tamanho": 184023,
-    "versao": "1.4.86"
+    "sha256": "dd6329c8b53a499195d02a3ec0312bdfd26975532f059ca4337e6e017392ccb3",
+    "tamanho": 184390,
+    "versao": "1.4.87"
    }
   },
   "verificar_canal": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 615
+ "serie": 616
 }
