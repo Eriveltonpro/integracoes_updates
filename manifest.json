@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22 15:17:31",
+ "gerado_em": "2026-12-22 15:54:27",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -205,15 +205,15 @@
   },
   "comfyui_imagens": {
    "1": {
-    "arquivo": "comfyui_imagens/1.2.9.pack",
-    "conteudo": "7aa631f4604d62ac5bbca74ddc6dfc5cdb808e5899c421a8cd8044c4a1bf4a95",
+    "arquivo": "comfyui_imagens/1.2.10.pack",
+    "conteudo": "9949c274c6707744eec06599fee8b3d24d1b35d449c1a2a0671c1f91907244a6",
     "notas": "",
     "publicada_em": "2026-12-22",
     "requer": [],
     "revogadas": [],
-    "sha256": "c1f1f9f5488dd7c49469f2fc8008d00497eb026844f84be96ca535736c22c0ce",
-    "tamanho": 56504,
-    "versao": "1.2.9"
+    "sha256": "f005a887c5f4b8874047fc554a22691c86e5ed699599910ffd92587489fcf6db",
+    "tamanho": 57677,
+    "versao": "1.2.10"
    }
   },
   "comparacao_graficos": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 622
+ "serie": 623
 }
