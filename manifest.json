@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22 14:07:32",
+ "gerado_em": "2026-12-22 15:17:31",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -549,18 +549,18 @@
   },
   "muse": {
    "1": {
-    "arquivo": "muse/1.0.5.pack",
-    "conteudo": "4eb02d9d2458b5e5565f5c8402a684af259b33b46988166b138301db2e562453",
+    "arquivo": "muse/1.0.6.pack",
+    "conteudo": "78ba2c6aa418a6f5f29bd87868d20e6f2b434ddc2da02a74b7d92c22fa75eafb",
     "notas": "",
-    "publicada_em": "2026-12-16",
+    "publicada_em": "2026-12-22",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "92e361ab4e0edb81445410e0d41fefcf1bfacc4229c9a373065c74a304d8d4fd",
-    "tamanho": 46960,
-    "versao": "1.0.5"
+    "sha256": "d4d2af49360b570d02c674ea515f0a5eaccd5e3c1f5d8226c4f2579e1b470ee3",
+    "tamanho": 47224,
+    "versao": "1.0.6"
    }
   },
   "musica_livre": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 621
+ "serie": 622
 }
