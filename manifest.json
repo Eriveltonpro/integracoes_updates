@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22 12:56:58",
+ "gerado_em": "2026-12-22 13:35:32",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -205,15 +205,15 @@
   },
   "comfyui_imagens": {
    "1": {
-    "arquivo": "comfyui_imagens/1.2.7.pack",
-    "conteudo": "7017936b3ab33be2c65f6a0836536cf821430314feb64bb9a6ad04e70a187010",
-    "notas": "motor nunca fica esquecido: morre junto com o app e o orfao e desligado ao abrir",
-    "publicada_em": "2026-12-21",
+    "arquivo": "comfyui_imagens/1.2.8.pack",
+    "conteudo": "44b11b7c0a86b24c67b44e51cd42b59e71168944e5cb1b14d752a44fe1d9a691",
+    "notas": "",
+    "publicada_em": "2026-12-22",
     "requer": [],
     "revogadas": [],
-    "sha256": "bc8f7b59487f7061cb7e2393e07e13d33bed3877c9a2041b7aff32599e0f9fc0",
-    "tamanho": 54634,
-    "versao": "1.2.7"
+    "sha256": "3e50fb9046d61f5f4b4422b78d0e57fc83121a17b631a16adb7a22a8a0e21364",
+    "tamanho": 54960,
+    "versao": "1.2.8"
    }
   },
   "comparacao_graficos": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 618
+ "serie": 619
 }
