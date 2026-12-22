@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21 13:52:50",
+ "gerado_em": "2026-12-22 12:56:58",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -763,15 +763,15 @@
   },
   "roteiro": {
    "1": {
-    "arquivo": "roteiro/1.4.3.pack",
-    "conteudo": "b2a2359f8a3d336e8c090af35199bebf178748dc4da2ed78b697de6b8d5821e1",
+    "arquivo": "roteiro/1.4.4.pack",
+    "conteudo": "3ce79a52c8448ebaad137b5bac165fba2f07a94b25ec430051bb2aea16ebe37e",
     "notas": "",
-    "publicada_em": "2026-12-21",
+    "publicada_em": "2026-12-22",
     "requer": [],
     "revogadas": [],
-    "sha256": "734045434ab3cec466ddce01cd3e71fc528e7bc6c41639e964b99505c2fb2a8f",
-    "tamanho": 27805,
-    "versao": "1.4.3"
+    "sha256": "4979c4a1f037e6de10c35f285f7618243d845a6b5831a6569eeafc54d3bcba40",
+    "tamanho": 28487,
+    "versao": "1.4.4"
    }
   },
   "separar_audio": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 617
+ "serie": 618
 }
