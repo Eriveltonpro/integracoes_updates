@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24 14:44:59",
+ "gerado_em": "2026-12-24 16:48:45",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -953,8 +953,8 @@
   },
   "youtube_uploader": {
    "1": {
-    "arquivo": "youtube_uploader/1.0.40.pack",
-    "conteudo": "1d5a7f362a72555a2987f76f63d1d0f270fae0a8f10b7ced844355ea3b3f3db1",
+    "arquivo": "youtube_uploader/1.0.41.pack",
+    "conteudo": "0b62633c47a93717003a490253aa25c404fef38b9caf4f6b3def74cea85dc203",
     "notas": "",
     "publicada_em": "2026-12-24",
     "requer": [
@@ -962,11 +962,11 @@
      "requests"
     ],
     "revogadas": [],
-    "sha256": "8881f3ca19bf91997b2d10223e0e123c5138db25d2567f946023d579c869a4fd",
-    "tamanho": 140197,
-    "versao": "1.0.40"
+    "sha256": "0545002da802aca8033f3e78856fa34af9558e217c8a276012744b95212e525b",
+    "tamanho": 143147,
+    "versao": "1.0.41"
    }
   }
  },
- "serie": 627
+ "serie": 628
 }
