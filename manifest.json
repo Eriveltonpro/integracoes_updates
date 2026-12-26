@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25 20:49:03",
+ "gerado_em": "2026-12-26 07:38:54",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -705,15 +705,15 @@
   },
   "pronuncias": {
    "1": {
-    "arquivo": "pronuncias/1.0.5.pack",
-    "conteudo": "1858088f3f1a832beb5609a199e66908455e6a986acf7bfcb6b3977190fd6654",
-    "notas": "termo Works Finder",
-    "publicada_em": "2026-12-17",
+    "arquivo": "pronuncias/1.0.6.pack",
+    "conteudo": "837d482f09c9b1f7c8c04b60f7a441d8b8fd87059125c5be59702ad502d74e8e",
+    "notas": "",
+    "publicada_em": "2026-12-26",
     "requer": [],
     "revogadas": [],
-    "sha256": "260ba31ac78e7c95922cc1b7b0a903a98c76f3aba839b33284b236d9fbd152ba",
-    "tamanho": 70560,
-    "versao": "1.0.5"
+    "sha256": "c7b92cfdefea024da5ac63f7bbb55f9c6264c1ac564470a99eab09d6681d7650",
+    "tamanho": 70588,
+    "versao": "1.0.6"
    }
   },
   "proxy_gratis": {
@@ -878,19 +878,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.87.pack",
-    "conteudo": "1a656599b21d23cde80401cfb96d119b833e712f4bfa7f7d7d4f770af48bec28",
-    "notas": "remove estalos nas emendas dos blocos de audio (rampa suavizada nas bordas e adeclick ao juntar MP3)",
-    "publicada_em": "2026-12-21",
+    "arquivo": "tts_likepoints/1.4.88.pack",
+    "conteudo": "0eceb3ee2fc29e9416588cb2034a90632570f61e62e730e2d64c31ae40289b1e",
+    "notas": "",
+    "publicada_em": "2026-12-26",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "dd6329c8b53a499195d02a3ec0312bdfd26975532f059ca4337e6e017392ccb3",
-    "tamanho": 184390,
-    "versao": "1.4.87"
+    "sha256": "3488e4e1d84038f6f81b8879ae81c9f6380fb4a4cfda4ca98905981ac31ffd8c",
+    "tamanho": 184423,
+    "versao": "1.4.88"
    }
   },
   "verificar_canal": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 630
+ "serie": 631
 }
