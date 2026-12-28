@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28 09:09:17",
+ "gerado_em": "2026-12-28 19:58:26",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -263,15 +263,15 @@
   },
   "dicas_jogos": {
    "1": {
-    "arquivo": "dicas_jogos/1.1.0.pack",
-    "conteudo": "ebd00c18375a54306d0d633baea284b319299ed7837330f0d1f489b4c154c216",
-    "notas": "1.1.0: cartao visual com capas (cansado de esperar? jogue X)",
-    "publicada_em": "2026-12-25",
+    "arquivo": "dicas_jogos/1.1.2.pack",
+    "conteudo": "20b79b531e9d73f55364f09bdb8bf3efd1939cd961a8de07a8582ac00b134fe3",
+    "notas": "1.1.2: cartao dos games vira faixa baixa, com todos os games, sem cobrir a fila",
+    "publicada_em": "2026-12-28",
     "requer": [],
     "revogadas": [],
-    "sha256": "9673b0a15aee115935db470267c54aa34747ecdf0f152b191321fcb2b8e03407",
-    "tamanho": 8995,
-    "versao": "1.1.0"
+    "sha256": "e2b0abc6495cae5ab14972f97536f538bd06533ed0b36f0cff2bef76c789bdef",
+    "tamanho": 9790,
+    "versao": "1.1.2"
    }
   },
   "digitacao_voz": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 632
+ "serie": 633
 }
