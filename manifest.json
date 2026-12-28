@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26 07:38:54",
+ "gerado_em": "2026-12-28 09:09:17",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -953,20 +953,20 @@
   },
   "youtube_uploader": {
    "1": {
-    "arquivo": "youtube_uploader/1.0.42.pack",
-    "conteudo": "ec74ddaf7f8968bc9099ca810cbae38af9fc23e5bf97bb8663d24c233f449b89",
-    "notas": "",
-    "publicada_em": "2026-12-25",
+    "arquivo": "youtube_uploader/1.0.43.pack",
+    "conteudo": "75b42897d15af79bf26f74e785e137d403fd9dbaafba7f4071c417193d4c1e03",
+    "notas": "Video publico ou agendado sai com anuncios ligados quando o app nao escolhe (antes saia desligado)",
+    "publicada_em": "2026-12-28",
     "requer": [
      "selenium",
      "requests"
     ],
     "revogadas": [],
-    "sha256": "8da7638b5dc393a948c3b8f54ce6d3fd1c1f063adf4d5d1801335e152fbeb96d",
-    "tamanho": 143315,
-    "versao": "1.0.42"
+    "sha256": "6caeda998a9f67a7a1a3d6ed1b4b5f176117f1671f6832646a5cea2958428f14",
+    "tamanho": 143400,
+    "versao": "1.0.43"
    }
   }
  },
- "serie": 631
+ "serie": 632
 }
