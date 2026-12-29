@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29 19:13:54",
+ "gerado_em": "2026-12-29 19:26:48",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.20.pack",
-    "conteudo": "d8aa68195ba2f8ace77c512937205156e2c101055d3a50644e3da8fd0a50557d",
-    "notas": "1.0.20: varios projetos (lista de conversas, projetos_listar/projeto_pedir), menos voltas (guia repetido, espera longa), pergunta simples rapida",
-    "publicada_em": "2026-12-20",
+    "arquivo": "assistente_chat/1.0.21.pack",
+    "conteudo": "c93a18b614d7c24ce1832bd88cd237c32eaade833a77c8ce176d8c2f06a1815e",
+    "notas": "muitos projetos: abas com setas, Ver todos, e troca de conversa na hora sem sumir o chat",
+    "publicada_em": "2026-12-29",
     "requer": [],
     "revogadas": [],
-    "sha256": "396ce52bedace72edb26c4a7f7eb550760d5352e94b73155edeb97a696da169c",
-    "tamanho": 147302,
-    "versao": "1.0.20"
+    "sha256": "d6897382afcfe2761675506880b9906548eb22a7be0f60d1615bcf92e1248a5a",
+    "tamanho": 149677,
+    "versao": "1.0.21"
    }
   },
   "auth_login": {
@@ -968,5 +968,5 @@
    }
   }
  },
- "serie": 636
+ "serie": 637
 }
