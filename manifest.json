@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29 19:49:11",
+ "gerado_em": "2026-12-29 19:53:07",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -380,18 +380,18 @@
   },
   "gemini_imagens": {
    "1": {
-    "arquivo": "gemini_imagens/1.0.16.pack",
-    "conteudo": "3d15df8242951694c4867b79f9e28416c73b78cd4334347cb58573bb047fd4ba",
-    "notas": "",
-    "publicada_em": "2026-12-16",
+    "arquivo": "gemini_imagens/1.0.17.pack",
+    "conteudo": "ca96e7d728aea5f4178bce750fe31f174e06b6c5466eafcaf23de3733545a9ce",
+    "notas": "Gemini: tela nova de Imagens (botao Enviar, proporcao e salvar a imagem)",
+    "publicada_em": "2026-12-29",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "71bc2944ac71424e6de0f9e1ad6a68042684e3bf005afd2ea52249499f314d90",
-    "tamanho": 52259,
-    "versao": "1.0.16"
+    "sha256": "80c2a38dc41404e993ca5ded7ba82c11c93c0850d3aad7cc5ebbdeebb1e5355b",
+    "tamanho": 52683,
+    "versao": "1.0.17"
    }
   },
   "grok": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 638
+ "serie": 639
 }
