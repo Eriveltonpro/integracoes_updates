@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29 19:53:07",
+ "gerado_em": "2026-12-29 22:25:46",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -940,15 +940,15 @@
   },
   "voz_emocao": {
    "1": {
-    "arquivo": "voz_emocao/1.0.0.pack",
-    "conteudo": "7786605b9acca85adf431d9e248be948d24ec94cc5119688b7a2b1ece5d21ee8",
-    "notas": "Voz clonada com 39 emocoes, no computador da pessoa",
+    "arquivo": "voz_emocao/1.0.1.pack",
+    "conteudo": "f4fce18c6a02404f037f256d5fb85ac7d970c4430a42bed1f38d720b3565c008",
+    "notas": "",
     "publicada_em": "2026-12-29",
     "requer": [],
     "revogadas": [],
-    "sha256": "16ccee251b10bfa60158b5e8268dec2f37ee042cfd8ef7ced3640ef45ef77f67",
-    "tamanho": 36913,
-    "versao": "1.0.0"
+    "sha256": "800491887f4025bf597877908be5e4910c6e4fbde38c00e9b628c26e6f0e17fb",
+    "tamanho": 37239,
+    "versao": "1.0.1"
    }
   },
   "youtube_seo": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 639
+ "serie": 640
 }
