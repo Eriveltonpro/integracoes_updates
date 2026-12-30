@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30 10:20:38",
+ "gerado_em": "2026-12-30 19:01:04",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -189,18 +189,18 @@
   },
   "chatgpt_imagens": {
    "1": {
-    "arquivo": "chatgpt_imagens/1.6.17.pack",
-    "conteudo": "a5168ecf871782565c245c0098a4fba454fa026ffb7875590e08967428c01a9d",
-    "notas": "janela do Chrome nunca pula na frente: plano B fica atras das outras, sem foco (usa core/janela_quieta do app)",
-    "publicada_em": "2026-12-17",
+    "arquivo": "chatgpt_imagens/1.6.18.pack",
+    "conteudo": "2826be7915a7645e314b3c9a840a9631de14a4844cbb59e7035b22f797da8520",
+    "notas": "",
+    "publicada_em": "2026-12-30",
     "requer": [
      "selenium",
      "PIL"
     ],
     "revogadas": [],
-    "sha256": "9cbfb475933b89836e2b9a7f99edebb4f15e9d96bac4e0e755d800bffcce1f35",
-    "tamanho": 49292,
-    "versao": "1.6.17"
+    "sha256": "2ffa9a6e1358433f19fc9badc5c229df7943c71f846db64c9fa6f09b09efee51",
+    "tamanho": 50013,
+    "versao": "1.6.18"
    }
   },
   "comfyui_imagens": {
@@ -380,18 +380,18 @@
   },
   "gemini_imagens": {
    "1": {
-    "arquivo": "gemini_imagens/1.0.17.pack",
-    "conteudo": "ca96e7d728aea5f4178bce750fe31f174e06b6c5466eafcaf23de3733545a9ce",
-    "notas": "Gemini: tela nova de Imagens (botao Enviar, proporcao e salvar a imagem)",
-    "publicada_em": "2026-12-29",
+    "arquivo": "gemini_imagens/1.0.18.pack",
+    "conteudo": "3ecf6d0b19d707001fabcd38572f03220e6d99c1f0fa1ad8d467ebbaa8edb2da",
+    "notas": "",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "80c2a38dc41404e993ca5ded7ba82c11c93c0850d3aad7cc5ebbdeebb1e5355b",
-    "tamanho": 52683,
-    "versao": "1.0.17"
+    "sha256": "6559041feb2ec7b325106f0574171c8f0db941e0e3f16d544a2fbd140d4ff769",
+    "tamanho": 53140,
+    "versao": "1.0.18"
    }
   },
   "grok": {
@@ -549,18 +549,18 @@
   },
   "muse": {
    "1": {
-    "arquivo": "muse/1.0.6.pack",
-    "conteudo": "78ba2c6aa418a6f5f29bd87868d20e6f2b434ddc2da02a74b7d92c22fa75eafb",
+    "arquivo": "muse/1.0.7.pack",
+    "conteudo": "aba39ef8c55e01836b8c284bab00525d22488857137fdaa95e3efbcaf1780c78",
     "notas": "",
-    "publicada_em": "2026-12-22",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "d4d2af49360b570d02c674ea515f0a5eaccd5e3c1f5d8226c4f2579e1b470ee3",
-    "tamanho": 47224,
-    "versao": "1.0.6"
+    "sha256": "aaa794bb1f57e6df452e2393fce706611129131730276119f137f7df84b01099",
+    "tamanho": 47662,
+    "versao": "1.0.7"
    }
   },
   "musica_livre": {
@@ -924,18 +924,18 @@
   },
   "vids": {
    "1": {
-    "arquivo": "vids/1.0.24.pack",
-    "conteudo": "bb8cd68f669b7e7d6b9d0803f766e5c7c7db5d933a4301c14c1e422582f0e609",
-    "notas": "12/2026: modal 'Vamos comecar a criar' (chega atrasado) fechado com proporcao certa, prazo e erro claro; clique que encontra o modal por cima fecha e segue; Animar sobe a imagem pelo botao 'Adicionar imagem' (input novo fora do painel), seletor de arquivo do Windows interceptado",
-    "publicada_em": "2026-12-04",
+    "arquivo": "vids/1.0.25.pack",
+    "conteudo": "dded2344e6356849aebc058b4a9a224fe25231ef15574f882f4171a08dc06439",
+    "notas": "",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "deedcb704379de9ab78bfd2ab96a546e7af2b3d16f7e7fef96d658026e7983e9",
-    "tamanho": 63294,
-    "versao": "1.0.24"
+    "sha256": "da71d4f53d734c41990f2633fca3b04ba95cb9722644a47b0ffd43921ea65f4f",
+    "tamanho": 63638,
+    "versao": "1.0.25"
    }
   },
   "voz_emocao": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 645
+ "serie": 646
 }
