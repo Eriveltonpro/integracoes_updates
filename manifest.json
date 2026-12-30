@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30 08:32:10",
+ "gerado_em": "2026-12-30 08:32:29",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -48,15 +48,15 @@
   },
   "assistente_chat": {
    "1": {
-    "arquivo": "assistente_chat/1.0.21.pack",
-    "conteudo": "c93a18b614d7c24ce1832bd88cd237c32eaade833a77c8ce176d8c2f06a1815e",
-    "notas": "muitos projetos: abas com setas, Ver todos, e troca de conversa na hora sem sumir o chat",
-    "publicada_em": "2026-12-29",
+    "arquivo": "assistente_chat/1.0.22.pack",
+    "conteudo": "2918406a3d0e8b5ab880368b8e365a9465dac6b7de35b8a373835812622e566f",
+    "notas": "no Mac volta a achar o Claude Code e o Codex quando o app abre pelo Finder",
+    "publicada_em": "2026-12-30",
     "requer": [],
     "revogadas": [],
-    "sha256": "d6897382afcfe2761675506880b9906548eb22a7be0f60d1615bcf92e1248a5a",
-    "tamanho": 149677,
-    "versao": "1.0.21"
+    "sha256": "a551a296b20f3f52e0a33743c175d514fba3c7e3155765cef0f9379cd3afc3b4",
+    "tamanho": 149828,
+    "versao": "1.0.22"
    }
   },
   "auth_login": {
@@ -878,19 +878,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.90.pack",
-    "conteudo": "4edc5da8cbe0c91e89adc74e5410416b57a8b35974708713a562af1b50a4257c",
-    "notas": "Thalita fora: a Microsoft devolvia a Francisca no lugar; vira Ava e o portugues usa so Brian/Ava/Andrew/Emma",
-    "publicada_em": "2026-12-30",
+    "arquivo": "tts_likepoints/1.4.89.pack",
+    "conteudo": "38d183dded5bfff278fa5b92bc1290d1e75449ceef243635b9df3034a4ee2922",
+    "notas": "numero romano com contexto vira palavra (seculo XVII, Dom Pedro II, capitulo IV)",
+    "publicada_em": "2026-12-29",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "f65f52f05bc7c9128b9f7feda96c9b980bb206685467eb6275defa29cad9d791",
-    "tamanho": 188369,
-    "versao": "1.4.90"
+    "sha256": "41661f22216768abd6ffee51c5f58cdcdf6b4808da39791a6f70ece1fb378536",
+    "tamanho": 187687,
+    "versao": "1.4.89"
    }
   },
   "verificar_canal": {
