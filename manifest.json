@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30 19:01:04",
+ "gerado_em": "2026-12-30 20:11:42",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -61,18 +61,18 @@
   },
   "auth_login": {
    "1": {
-    "arquivo": "auth_login/1.0.9.pack",
-    "conteudo": "9d7f04f03def964cd6db3841777ec55a60bce6a3b9d1f8c540366482ad6bf842",
-    "notas": "",
-    "publicada_em": "2026-12-28",
+    "arquivo": "auth_login/1.0.10.pack",
+    "conteudo": "5ea91ba4cd6e078a0babee471518a6670d30efcdb7f440fd0f514500e411482c",
+    "notas": "janela de login nunca fica escondida",
+    "publicada_em": "2026-12-30",
     "requer": [
      "requests",
      "flask"
     ],
     "revogadas": [],
-    "sha256": "42111f9d65717a84d897652db38ee14ec654f8970d8d5816ddce8c2af2df35ef",
-    "tamanho": 24404,
-    "versao": "1.0.9"
+    "sha256": "3bd9cca21e07dab8c47ae9e810408db78b45389d75edaa2d9373b74e973df6b9",
+    "tamanho": 30387,
+    "versao": "1.0.10"
    }
   },
   "avatar_falante": {
@@ -396,18 +396,18 @@
   },
   "grok": {
    "1": {
-    "arquivo": "grok/1.0.13.pack",
-    "conteudo": "4e1576701f83bb42923b6bc8ded774edaebdbcd3f954b835575634e5eda41d33",
-    "notas": "",
-    "publicada_em": "2026-11-18",
+    "arquivo": "grok/1.0.14.pack",
+    "conteudo": "95eb5f30c64f35ca185ed1f90f7e491dfea0c14d6afac1ab8168c7d892785f39",
+    "notas": "janela de login nunca fica escondida",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "dd9e4d204549188d54474b5e967e28266f0065fe37afabfd6be639af445e285c",
-    "tamanho": 46402,
-    "versao": "1.0.13"
+    "sha256": "8c6758f5358b4327cdb4fd89b53cf94a09c0a3f5208cc9221567eeb194d40c95",
+    "tamanho": 48603,
+    "versao": "1.0.14"
    }
   },
   "happyshrimp": {
@@ -440,18 +440,18 @@
   },
   "heygen": {
    "1": {
-    "arquivo": "heygen/1.0.1.pack",
-    "conteudo": "2adcb81bccee7b3857555c8c1534c48c68c76d41b3f18f8351c0aaa85b472b0f",
-    "notas": "Chrome da janela fecha com calma (taskkill sem /F e espera) antes de forcar: o Google nao derruba a conta ao reabrir",
-    "publicada_em": "2026-11-06",
+    "arquivo": "heygen/1.0.2.pack",
+    "conteudo": "5adae2da026b74f5f00f7bacf61aba7f6746399b2e2bb0292892f9563d13d0e8",
+    "notas": "janela de login nunca fica escondida",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "a21d4e019ff4f7b9d82880be9ac0925badc5e40e64183d0a8dd81d26879ab628",
-    "tamanho": 39259,
-    "versao": "1.0.1"
+    "sha256": "7aedd98f92930d0c989dfc41cfd431f4d81e5763e63a91336989ae88810308c2",
+    "tamanho": 41492,
+    "versao": "1.0.2"
    }
   },
   "instagram_uploader": {
@@ -674,18 +674,18 @@
   },
   "piclumen": {
    "1": {
-    "arquivo": "piclumen/1.0.12.pack",
-    "conteudo": "246e413148b2e0621a7a335137673f1aff2dd5eb094f9b11a8ea49a1647df507",
-    "notas": "Chrome da janela fecha com calma (taskkill sem /F e espera) antes de forcar: o Google nao derruba a conta ao reabrir",
-    "publicada_em": "2026-11-06",
+    "arquivo": "piclumen/1.0.13.pack",
+    "conteudo": "5248ed854fa9babf9391ccb98cd73e64e2812a5d6728eb0e5cfe98548da1cbac",
+    "notas": "janela de login nunca fica escondida",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "09e8e736d8d1fd4f7c6d6293b20a9fe8a75d2c899f740451135aff26fbbf47e5",
-    "tamanho": 41364,
-    "versao": "1.0.12"
+    "sha256": "4ab1ce68cbe9dd832cb4de8b38af6bd1353b1974252cb197178e1cf9dc5c23cf",
+    "tamanho": 43749,
+    "versao": "1.0.13"
    }
   },
   "placas_video": {
@@ -908,18 +908,18 @@
   },
   "vibes": {
    "1": {
-    "arquivo": "vibes/1.0.11.pack",
-    "conteudo": "3f78ab0165a0ccbc7afe44de2a5010feb03f13052620f587f1c4ba57da7370c1",
-    "notas": "Chrome da janela fecha com calma (taskkill sem /F e espera) antes de forcar: o Google nao derruba a conta ao reabrir",
-    "publicada_em": "2026-11-06",
+    "arquivo": "vibes/1.0.12.pack",
+    "conteudo": "fc5d2142a9ac4a7ad062d5eb0c865962551471942762032c7413acbf842c171e",
+    "notas": "janela de login nunca fica escondida",
+    "publicada_em": "2026-12-30",
     "requer": [
      "websocket",
      "psutil"
     ],
     "revogadas": [],
-    "sha256": "6622d67da933be50a798df0dee8dc4fa93d566d80104af9b893f3d5565181b30",
-    "tamanho": 44994,
-    "versao": "1.0.11"
+    "sha256": "1df800fa3e2d6d514a201ea0dc5d9c9d6203eb428040d5a38750e2fb3abbc5ab",
+    "tamanho": 47224,
+    "versao": "1.0.12"
    }
   },
   "vids": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 646
+ "serie": 647
 }
