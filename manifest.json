@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30 09:39:04",
+ "gerado_em": "2026-12-30 10:20:38",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -940,15 +940,15 @@
   },
   "voz_emocao": {
    "1": {
-    "arquivo": "voz_emocao/1.1.0.pack",
-    "conteudo": "cf613cdcad61cfe0adf46f342c4771273bad7bb24df42140b8e89c9dbc3f52ed",
-    "notas": "Emocao da voz para todas as ferramentas: componente pronto de tela, amostras para ouvir na hora e narracao com emocao em voz clonada e voz gratis",
+    "arquivo": "voz_emocao/1.1.1.pack",
+    "conteudo": "5b750bd17302414930445f1972f22f9e8ff6f6832565be864602d2d86210238a",
+    "notas": "",
     "publicada_em": "2026-12-30",
     "requer": [],
     "revogadas": [],
-    "sha256": "610777b964d845efe01e26d56fdedf57185f3a09bb4836de207aeb3fe6000d9d",
-    "tamanho": 47319,
-    "versao": "1.1.0"
+    "sha256": "3ccf06b2ca7798ad57385fdd9f479722cdf073649cce32549529b564c748906a",
+    "tamanho": 47710,
+    "versao": "1.1.1"
    }
   },
   "youtube_seo": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 644
+ "serie": 645
 }
