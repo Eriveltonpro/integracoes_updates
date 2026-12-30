@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30 08:32:29",
+ "gerado_em": "2026-12-30 08:33:45",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -878,19 +878,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.89.pack",
-    "conteudo": "38d183dded5bfff278fa5b92bc1290d1e75449ceef243635b9df3034a4ee2922",
-    "notas": "numero romano com contexto vira palavra (seculo XVII, Dom Pedro II, capitulo IV)",
-    "publicada_em": "2026-12-29",
+    "arquivo": "tts_likepoints/1.4.90.pack",
+    "conteudo": "4edc5da8cbe0c91e89adc74e5410416b57a8b35974708713a562af1b50a4257c",
+    "notas": "Thalita fora: a Microsoft devolvia a Francisca no lugar; vira Ava e o portugues usa so Brian/Ava/Andrew/Emma",
+    "publicada_em": "2026-12-30",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "41661f22216768abd6ffee51c5f58cdcdf6b4808da39791a6f70ece1fb378536",
-    "tamanho": 187687,
-    "versao": "1.4.89"
+    "sha256": "f65f52f05bc7c9128b9f7feda96c9b980bb206685467eb6275defa29cad9d791",
+    "tamanho": 188369,
+    "versao": "1.4.90"
    }
   },
   "verificar_canal": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 641
+ "serie": 642
 }
