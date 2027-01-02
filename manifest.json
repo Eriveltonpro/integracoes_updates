@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31 14:43:04",
+ "gerado_em": "2027-01-02 08:28:46",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -878,19 +878,19 @@
   },
   "tts_likepoints": {
    "1": {
-    "arquivo": "tts_likepoints/1.4.90.pack",
-    "conteudo": "4edc5da8cbe0c91e89adc74e5410416b57a8b35974708713a562af1b50a4257c",
-    "notas": "Thalita fora: a Microsoft devolvia a Francisca no lugar; vira Ava e o portugues usa so Brian/Ava/Andrew/Emma",
-    "publicada_em": "2026-12-30",
+    "arquivo": "tts_likepoints/1.4.91.pack",
+    "conteudo": "dc48fb9631a7b17d9837ceaf0259b6f56babfd032063bdce67db6faee639bfeb",
+    "notas": "1.4.91 (02/01/2027): pausa marcada no texto ([pausa 2s], break do SSML) e pausa em ms (ttskit.pausas), dicionario do computador com rotas para a tela, Kokoro opcional na placa NVIDIA (ttskit.kokoro_gpu) e sem esperar a placa quando roda no processador; numero concorda com palavra feminina que nao termina em a (duas vezes, vinte e uma imagens).",
+    "publicada_em": "2027-01-02",
     "requer": [
      "edge_tts",
      "aiohttp",
      "certifi"
     ],
     "revogadas": [],
-    "sha256": "f65f52f05bc7c9128b9f7feda96c9b980bb206685467eb6275defa29cad9d791",
-    "tamanho": 188369,
-    "versao": "1.4.90"
+    "sha256": "f4599e922a341b6da5606ecf2564208098744007c351f7b44a074e00f5ba27c9",
+    "tamanho": 196134,
+    "versao": "1.4.91"
    }
   },
   "verificar_canal": {
@@ -981,5 +981,5 @@
    }
   }
  },
- "serie": 649
+ "serie": 650
 }
