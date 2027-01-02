@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02 10:40:26",
+ "gerado_em": "2027-01-02 10:50:55",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -133,17 +133,17 @@
   },
   "bilibili_uploader": {
    "1": {
-    "arquivo": "bilibili_uploader/1.0.7.pack",
-    "conteudo": "ae2769d9db2e223da8bf6eb024f9414d22864a0b2366d75dc046a08dcb1c2b46",
-    "notas": "",
-    "publicada_em": "2026-12-11",
+    "arquivo": "bilibili_uploader/1.0.8.pack",
+    "conteudo": "4c33daa279537e9861bd6c12e4341678c3a7942fd2b2a15b4dd3fb5898c4b089",
+    "notas": "Canal e video postado aparecem sozinhos em Meus canais, no painel Like Points",
+    "publicada_em": "2027-01-02",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "8ba7b58198a9bec64f9c62eb3291c1f668892b19c9e33e1aef909defa557d9e4",
-    "tamanho": 33085,
-    "versao": "1.0.7"
+    "sha256": "7db76f42def666c21817e4e8d1944403c6669f3e010fc775dd91b7cfe745e4e8",
+    "tamanho": 36139,
+    "versao": "1.0.8"
    }
   },
   "bonecos_3d": {
@@ -319,17 +319,17 @@
   },
   "facebook_uploader": {
    "1": {
-    "arquivo": "facebook_uploader/1.2.0.pack",
-    "conteudo": "b972eb5596ede9ea6df0b1f81f6265fe1b1c76661a948ec233b199dc279f8f8f",
-    "notas": "",
-    "publicada_em": "2026-12-31",
+    "arquivo": "facebook_uploader/1.2.1.pack",
+    "conteudo": "55c8cbda6203f91e6e0e0bd8b74b739953b118715c9cb6e993da46160f5eed6b",
+    "notas": "Canal e video postado aparecem sozinhos em Meus canais, no painel Like Points",
+    "publicada_em": "2027-01-02",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "066e2829dd913040115ceeea93b106b960cfec73e9f394bc8b7c3622cca1334c",
-    "tamanho": 44079,
-    "versao": "1.2.0"
+    "sha256": "bafd17154c8f2e661d71a86c369dda3d562eb6739028a7931a412809ca8f08c9",
+    "tamanho": 47285,
+    "versao": "1.2.1"
    }
   },
   "fatos_reais": {
@@ -473,17 +473,17 @@
   },
   "instagram_uploader": {
    "1": {
-    "arquivo": "instagram_uploader/1.0.11.pack",
-    "conteudo": "a02a64dec4144fa2bd8608337c1a5317b71eacffa9dad88d0b87690d8d17f5ef",
-    "notas": "",
-    "publicada_em": "2026-12-11",
+    "arquivo": "instagram_uploader/1.0.12.pack",
+    "conteudo": "fe084799083bed3210ca4c6c1f3dccb523ab4ef36a212eed7f8bbbf0b99b8fd8",
+    "notas": "Canal e video postado aparecem sozinhos em Meus canais, no painel Like Points",
+    "publicada_em": "2027-01-02",
     "requer": [
      "selenium"
     ],
     "revogadas": [],
-    "sha256": "a04a848ca753a27074e5ea465d3a9d74ed0c8da6e94ddc44feb62e780d619f4c",
-    "tamanho": 27300,
-    "versao": "1.0.11"
+    "sha256": "641c785023050542480418d766a8c19352fdd7a2197770e8b40199a6a8d3a358",
+    "tamanho": 30328,
+    "versao": "1.0.12"
    }
   },
   "interface_janela": {
@@ -983,20 +983,20 @@
   },
   "youtube_uploader": {
    "1": {
-    "arquivo": "youtube_uploader/1.0.43.pack",
-    "conteudo": "75b42897d15af79bf26f74e785e137d403fd9dbaafba7f4071c417193d4c1e03",
-    "notas": "Video publico ou agendado sai com anuncios ligados quando o app nao escolhe (antes saia desligado)",
-    "publicada_em": "2026-12-28",
+    "arquivo": "youtube_uploader/1.0.44.pack",
+    "conteudo": "7531ac8e453c7917ac403569f7b0e9298884e911a4fe6d8954f81c1ba2a6c01f",
+    "notas": "Canal e video postado aparecem sozinhos em Meus canais, no painel Like Points",
+    "publicada_em": "2027-01-02",
     "requer": [
      "selenium",
      "requests"
     ],
     "revogadas": [],
-    "sha256": "6caeda998a9f67a7a1a3d6ed1b4b5f176117f1671f6832646a5cea2958428f14",
-    "tamanho": 143400,
-    "versao": "1.0.43"
+    "sha256": "06ce4250ef5d4867da200c41196e668c07e34477109b04982edbd33a06ce6788",
+    "tamanho": 146095,
+    "versao": "1.0.44"
    }
   }
  },
- "serie": 653
+ "serie": 654
 }
