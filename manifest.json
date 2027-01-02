@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02 10:35:29",
+ "gerado_em": "2027-01-02 10:40:26",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -116,9 +116,9 @@
   },
   "baixar_logado": {
    "1": {
-    "arquivo": "baixar_logado/1.0.0.pack",
-    "conteudo": "235bb2ca0023932fdbf4ba1f2c83ef34b261477c34d2df9c29dd7d481af1211d",
-    "notas": "nasce: baixa do YouTube logado quando a internet esta bloqueada",
+    "arquivo": "baixar_logado/1.0.1.pack",
+    "conteudo": "1bb89ebd77fcaf3854faa1555be8daaec7d893fe0c783b0b00fc16f995b7ded4",
+    "notas": "abre em segundo plano",
     "publicada_em": "2027-01-02",
     "requer": [
      "yt_dlp",
@@ -126,9 +126,9 @@
      "requests"
     ],
     "revogadas": [],
-    "sha256": "223f8a3e717aac15e7f718a281a41925ff39635efb371439664a5c983c9cb605",
-    "tamanho": 13574,
-    "versao": "1.0.0"
+    "sha256": "90483f4ecd55b91105da98929f4780c4da333126edde648b85c742c71f9cd6a5",
+    "tamanho": 13627,
+    "versao": "1.0.1"
    }
   },
   "bilibili_uploader": {
@@ -998,5 +998,5 @@
    }
   }
  },
- "serie": 652
+ "serie": 653
 }
