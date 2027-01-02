@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02 10:50:55",
+ "gerado_em": "2027-01-02 10:53:57",
  "integracoes": {
   "acemusic": {
    "1": {
@@ -235,17 +235,39 @@
   },
   "comparacao_graficos": {
    "1": {
-    "arquivo": "comparacao_graficos/1.0.6.pack",
-    "conteudo": "8ddeca9031a9c569450ccdfb88fbe0ef93dc5253f6b78c9c16c02ac75ad784e9",
-    "notas": "card cabe nome em 2 linhas; vencedor acima do card",
-    "publicada_em": "2026-11-19",
+    "arquivo": "comparacao_graficos/1.0.7.pack",
+    "conteudo": "ca51acab3a36e7615ec2ba26cb6db8c9f07d9ec98bd60ab18907d226f1f877c0",
+    "notas": "",
+    "publicada_em": "2027-01-02",
     "requer": [
      "PIL"
     ],
     "revogadas": [],
-    "sha256": "ccce15714572aeb80ea84e421dcaeefacc4e0d477521ef89f0f20863586ae9e0",
-    "tamanho": 25633,
-    "versao": "1.0.6"
+    "sha256": "f4914cdf4349ea44e9a7cd14822fbc1cef0aad12674d2f49fd51d868c1bb0c61",
+    "tamanho": 35549,
+    "versao": "1.0.7"
+   }
+  },
+  "comparacao_motor": {
+   "1": {
+    "arquivo": "comparacao_motor/1.1.1.pack",
+    "conteudo": "4d37015de1df8f6514dda6f7e38b67278614db7a05131d1838fbc978fd8e0dab",
+    "notas": "1.1.1 (02/01/2027): abertura com cortes no ritmo da narracao e som nos cortes (comparacao_graficos 1.0.7). 1.0.0 (07/12/2026): extraido de Comparacao_viral/core (pipeline, ia, projetos, prompts) sem mudar a logica; paths/log/hardware/ai33 viraram adaptadores. Usado pela Torre Dark (formato comparacao_viral). O app de origem ainda usa o core proprio: migrar para este mestre quando a sessao do app combinar.",
+    "publicada_em": "2027-01-02",
+    "requer": [
+     "comparakit",
+     "dadoskit",
+     "graficokit",
+     "musicakit",
+     "ttskit",
+     "nichokit",
+     "roteirokit",
+     "slopkit"
+    ],
+    "revogadas": [],
+    "sha256": "7a7673bf563f4430779a0e67cbc2a852d4b6b55dbcce7def17f760ce0943fd56",
+    "tamanho": 27030,
+    "versao": "1.1.1"
    }
   },
   "conectar_ia": {
@@ -998,5 +1020,5 @@
    }
   }
  },
- "serie": 654
+ "serie": 655
 }
